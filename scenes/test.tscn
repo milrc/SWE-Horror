@@ -5,6 +5,8 @@
 [ext_resource type="Texture2D" uid="uid://j5vw22vkqkho" path="res://art/maintenance/concrete_floor.png" id="3_yk7ts"]
 [ext_resource type="Texture2D" uid="uid://dcwoefe2ssu7q" path="res://art/maintenance/maintenance_ceiling.png" id="4_ajshl"]
 [ext_resource type="Shader" uid="uid://d3bad5e43mkxi" path="res://art/shaders/materials/textured_texel_space.gdshader" id="5_7mbro"]
+[ext_resource type="Texture2D" uid="uid://birtjovn1xo5" path="res://art/maintenance/facility_wall_normal.png" id="5_44saj"]
+[ext_resource type="Texture2D" uid="uid://dl3n0cnwklapc" path="res://art/maintenance/maintenance_ceiling_normal.png" id="6_7mbro"]
 [ext_resource type="Script" uid="uid://c7msvtgbkusrl" path="res://scripts/environment/Surface.cs" id="6_ff6ho"]
 [ext_resource type="Script" uid="uid://2ogyfm77o8gl" path="res://scripts/environment/ScaledSprite.cs" id="7_7yos8"]
 [ext_resource type="Script" uid="uid://bv77fbmwpibv1" path="res://scripts/environment/Wall.cs" id="8_5jxlq"]
@@ -17,12 +19,6 @@
 background_mode = 1
 background_color = Color(1, 1, 1, 1)
 ambient_light_source = 3
-
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_7mbro"]
-render_priority = 0
-shader = ExtResource("5_7mbro")
-shader_parameter/texture_albedo = ExtResource("3_yk7ts")
-shader_parameter/roughness = 0.752
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_ff6ho"]
 render_priority = 0
@@ -117,241 +113,279 @@ shader_parameter/roughness = 0.752
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_gsk6d"]
 render_priority = 0
 shader = ExtResource("5_7mbro")
-shader_parameter/texture_albedo = ExtResource("4_ajshl")
-shader_parameter/roughness = 0.615
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_2cnsr"]
-size = Vector3(1, 1, 0.05)
+shader_parameter/texture_albedo = ExtResource("3_yk7ts")
+shader_parameter/roughness = 0.752
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_2cnsr"]
 render_priority = 0
 shader = ExtResource("5_7mbro")
-shader_parameter/texture_albedo = ExtResource("2_uacia")
-shader_parameter/roughness = 0.634
+shader_parameter/texture_albedo = ExtResource("4_ajshl")
+shader_parameter/normal_map = ExtResource("6_7mbro")
+shader_parameter/roughness = 0.615
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_75pfo"]
+[sub_resource type="BoxShape3D" id="BoxShape3D_4k8fq"]
 size = Vector3(1, 1, 0.05)
-
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_4k8fq"]
-render_priority = 0
-shader = ExtResource("5_7mbro")
-shader_parameter/texture_albedo = ExtResource("2_uacia")
-shader_parameter/roughness = 0.634
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_75pfo"]
 render_priority = 0
 shader = ExtResource("5_7mbro")
-shader_parameter/texture_albedo = ExtResource("4_ajshl")
-shader_parameter/roughness = 0.615
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_5civd"]
-size = Vector3(1, 1, 0.05)
-
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_gv2t6"]
-render_priority = 0
-shader = ExtResource("5_7mbro")
 shader_parameter/texture_albedo = ExtResource("2_uacia")
+shader_parameter/normal_map = ExtResource("5_44saj")
 shader_parameter/roughness = 0.634
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_gv2t6"]
+size = Vector3(1, 1, 0.05)
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_1xwo4"]
 render_priority = 0
 shader = ExtResource("5_7mbro")
-shader_parameter/texture_albedo = ExtResource("4_ajshl")
-shader_parameter/roughness = 0.615
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_p8c7m"]
-size = Vector3(1, 1, 0.05)
+shader_parameter/texture_albedo = ExtResource("2_uacia")
+shader_parameter/normal_map = ExtResource("5_44saj")
+shader_parameter/roughness = 0.634
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_5civd"]
 render_priority = 0
 shader = ExtResource("5_7mbro")
-shader_parameter/texture_albedo = ExtResource("2_uacia")
-shader_parameter/roughness = 0.634
-
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_mi64w"]
-render_priority = 0
-shader = ExtResource("5_7mbro")
 shader_parameter/texture_albedo = ExtResource("4_ajshl")
+shader_parameter/normal_map = ExtResource("6_7mbro")
 shader_parameter/roughness = 0.615
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_q6ayx"]
+[sub_resource type="BoxShape3D" id="BoxShape3D_mi64w"]
 size = Vector3(1, 1, 0.05)
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_ds53i"]
 render_priority = 0
 shader = ExtResource("5_7mbro")
 shader_parameter/texture_albedo = ExtResource("2_uacia")
+shader_parameter/normal_map = ExtResource("5_44saj")
 shader_parameter/roughness = 0.634
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_s6cx0"]
-size = Vector3(1, 1, 0.05)
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_p8c7m"]
 render_priority = 0
 shader = ExtResource("5_7mbro")
-shader_parameter/texture_albedo = ExtResource("2_uacia")
-shader_parameter/roughness = 0.634
-
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_3ss0b"]
-render_priority = 0
-shader = ExtResource("5_7mbro")
 shader_parameter/texture_albedo = ExtResource("4_ajshl")
+shader_parameter/normal_map = ExtResource("6_7mbro")
 shader_parameter/roughness = 0.615
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_335pd"]
+[sub_resource type="BoxShape3D" id="BoxShape3D_3ss0b"]
 size = Vector3(1, 1, 0.05)
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_mftsw"]
 render_priority = 0
 shader = ExtResource("5_7mbro")
 shader_parameter/texture_albedo = ExtResource("2_uacia")
+shader_parameter/normal_map = ExtResource("5_44saj")
 shader_parameter/roughness = 0.634
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_q6ayx"]
 render_priority = 0
 shader = ExtResource("5_7mbro")
 shader_parameter/texture_albedo = ExtResource("4_ajshl")
+shader_parameter/normal_map = ExtResource("6_7mbro")
 shader_parameter/roughness = 0.615
 
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_iq7xp"]
-render_priority = 0
-shader = ExtResource("5_7mbro")
-shader_parameter/texture_albedo = ExtResource("4_ajshl")
-shader_parameter/roughness = 0.615
+[sub_resource type="BoxShape3D" id="BoxShape3D_iq7xp"]
+size = Vector3(1, 1, 0.05)
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_s6cx0"]
 render_priority = 0
 shader = ExtResource("5_7mbro")
-shader_parameter/texture_albedo = ExtResource("4_ajshl")
-shader_parameter/roughness = 0.615
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_n11rl"]
-size = Vector3(1, 1, 0.05)
-
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_emonu"]
-render_priority = 0
-shader = ExtResource("5_7mbro")
 shader_parameter/texture_albedo = ExtResource("2_uacia")
+shader_parameter/normal_map = ExtResource("5_44saj")
 shader_parameter/roughness = 0.634
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_emonu"]
+size = Vector3(1, 1, 0.05)
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_pdwa4"]
 render_priority = 0
 shader = ExtResource("5_7mbro")
-shader_parameter/texture_albedo = ExtResource("4_ajshl")
-shader_parameter/roughness = 0.615
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_35prk"]
-size = Vector3(1, 1, 0.05)
+shader_parameter/texture_albedo = ExtResource("2_uacia")
+shader_parameter/normal_map = ExtResource("5_44saj")
+shader_parameter/roughness = 0.634
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_335pd"]
 render_priority = 0
 shader = ExtResource("5_7mbro")
-shader_parameter/texture_albedo = ExtResource("2_uacia")
-shader_parameter/roughness = 0.634
-
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_376r3"]
-render_priority = 0
-shader = ExtResource("5_7mbro")
 shader_parameter/texture_albedo = ExtResource("4_ajshl")
+shader_parameter/normal_map = ExtResource("6_7mbro")
 shader_parameter/roughness = 0.615
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_376r3"]
+size = Vector3(1, 1, 0.05)
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_xsg57"]
 render_priority = 0
 shader = ExtResource("5_7mbro")
-shader_parameter/texture_albedo = ExtResource("4_ajshl")
-shader_parameter/roughness = 0.615
+shader_parameter/texture_albedo = ExtResource("2_uacia")
+shader_parameter/normal_map = ExtResource("5_44saj")
+shader_parameter/roughness = 0.634
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_qx18j"]
 render_priority = 0
 shader = ExtResource("5_7mbro")
 shader_parameter/texture_albedo = ExtResource("4_ajshl")
+shader_parameter/normal_map = ExtResource("6_7mbro")
 shader_parameter/roughness = 0.615
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_eixnv"]
-size = Vector3(1, 1, 0.05)
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_cgmg2"]
 render_priority = 0
 shader = ExtResource("5_7mbro")
-shader_parameter/texture_albedo = ExtResource("2_uacia")
-shader_parameter/roughness = 0.634
+shader_parameter/texture_albedo = ExtResource("4_ajshl")
+shader_parameter/normal_map = ExtResource("6_7mbro")
+shader_parameter/roughness = 0.615
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_n11rl"]
 render_priority = 0
 shader = ExtResource("5_7mbro")
 shader_parameter/texture_albedo = ExtResource("4_ajshl")
+shader_parameter/normal_map = ExtResource("6_7mbro")
 shader_parameter/roughness = 0.615
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_vqdru"]
-size = Vector3(1, 1, 0.05)
-
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_y8o6s"]
-render_priority = 0
-shader = ExtResource("5_7mbro")
-shader_parameter/texture_albedo = ExtResource("2_uacia")
-shader_parameter/roughness = 0.634
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_tbman"]
+[sub_resource type="BoxShape3D" id="BoxShape3D_y8o6s"]
 size = Vector3(1, 1, 0.05)
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_1urli"]
 render_priority = 0
 shader = ExtResource("5_7mbro")
 shader_parameter/texture_albedo = ExtResource("2_uacia")
+shader_parameter/normal_map = ExtResource("5_44saj")
 shader_parameter/roughness = 0.634
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_35prk"]
 render_priority = 0
 shader = ExtResource("5_7mbro")
 shader_parameter/texture_albedo = ExtResource("4_ajshl")
+shader_parameter/normal_map = ExtResource("6_7mbro")
 shader_parameter/roughness = 0.615
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_elqqf"]
+[sub_resource type="BoxShape3D" id="BoxShape3D_eokji"]
 size = Vector3(1, 1, 0.05)
-
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_eokji"]
-render_priority = 0
-shader = ExtResource("5_7mbro")
-shader_parameter/texture_albedo = ExtResource("2_uacia")
-shader_parameter/roughness = 0.634
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_8nvs4"]
 render_priority = 0
 shader = ExtResource("5_7mbro")
-shader_parameter/texture_albedo = ExtResource("4_ajshl")
-shader_parameter/roughness = 0.615
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_80m0l"]
-size = Vector3(1, 1, 0.05)
+shader_parameter/texture_albedo = ExtResource("2_uacia")
+shader_parameter/normal_map = ExtResource("5_44saj")
+shader_parameter/roughness = 0.634
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_2ixbo"]
 render_priority = 0
 shader = ExtResource("5_7mbro")
-shader_parameter/texture_albedo = ExtResource("2_uacia")
-shader_parameter/roughness = 0.634
+shader_parameter/texture_albedo = ExtResource("4_ajshl")
+shader_parameter/normal_map = ExtResource("6_7mbro")
+shader_parameter/roughness = 0.615
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_uig8d"]
 render_priority = 0
 shader = ExtResource("5_7mbro")
 shader_parameter/texture_albedo = ExtResource("4_ajshl")
+shader_parameter/normal_map = ExtResource("6_7mbro")
 shader_parameter/roughness = 0.615
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_4amwq"]
-size = Vector3(1, 1, 0.05)
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_eixnv"]
 render_priority = 0
 shader = ExtResource("5_7mbro")
-shader_parameter/texture_albedo = ExtResource("2_uacia")
-shader_parameter/roughness = 0.634
+shader_parameter/texture_albedo = ExtResource("4_ajshl")
+shader_parameter/normal_map = ExtResource("6_7mbro")
+shader_parameter/roughness = 0.615
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_hpsc0"]
+[sub_resource type="BoxShape3D" id="BoxShape3D_68ewr"]
 size = Vector3(1, 1, 0.05)
 
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_68ewr"]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_osnag"]
 render_priority = 0
 shader = ExtResource("5_7mbro")
 shader_parameter/texture_albedo = ExtResource("2_uacia")
+shader_parameter/normal_map = ExtResource("5_44saj")
+shader_parameter/roughness = 0.634
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_vqdru"]
+render_priority = 0
+shader = ExtResource("5_7mbro")
+shader_parameter/texture_albedo = ExtResource("4_ajshl")
+shader_parameter/normal_map = ExtResource("6_7mbro")
+shader_parameter/roughness = 0.615
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_tnm51"]
+size = Vector3(1, 1, 0.05)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_tbman"]
+render_priority = 0
+shader = ExtResource("5_7mbro")
+shader_parameter/texture_albedo = ExtResource("2_uacia")
+shader_parameter/normal_map = ExtResource("5_44saj")
+shader_parameter/roughness = 0.634
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_gwri7"]
+size = Vector3(1, 1, 0.05)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_3t5ks"]
+render_priority = 0
+shader = ExtResource("5_7mbro")
+shader_parameter/texture_albedo = ExtResource("2_uacia")
+shader_parameter/normal_map = ExtResource("5_44saj")
+shader_parameter/roughness = 0.634
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_elqqf"]
+render_priority = 0
+shader = ExtResource("5_7mbro")
+shader_parameter/texture_albedo = ExtResource("4_ajshl")
+shader_parameter/normal_map = ExtResource("6_7mbro")
+shader_parameter/roughness = 0.615
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_tdgre"]
+size = Vector3(1, 1, 0.05)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_c0b3m"]
+render_priority = 0
+shader = ExtResource("5_7mbro")
+shader_parameter/texture_albedo = ExtResource("2_uacia")
+shader_parameter/normal_map = ExtResource("5_44saj")
+shader_parameter/roughness = 0.634
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_80m0l"]
+render_priority = 0
+shader = ExtResource("5_7mbro")
+shader_parameter/texture_albedo = ExtResource("4_ajshl")
+shader_parameter/normal_map = ExtResource("6_7mbro")
+shader_parameter/roughness = 0.615
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qfy4l"]
+size = Vector3(1, 1, 0.05)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ho4wr"]
+render_priority = 0
+shader = ExtResource("5_7mbro")
+shader_parameter/texture_albedo = ExtResource("2_uacia")
+shader_parameter/normal_map = ExtResource("5_44saj")
+shader_parameter/roughness = 0.634
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_4amwq"]
+render_priority = 0
+shader = ExtResource("5_7mbro")
+shader_parameter/texture_albedo = ExtResource("4_ajshl")
+shader_parameter/normal_map = ExtResource("6_7mbro")
+shader_parameter/roughness = 0.615
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3w526"]
+size = Vector3(1, 1, 0.05)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_hpsc0"]
+render_priority = 0
+shader = ExtResource("5_7mbro")
+shader_parameter/texture_albedo = ExtResource("2_uacia")
+shader_parameter/normal_map = ExtResource("5_44saj")
+shader_parameter/roughness = 0.634
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_tgrws"]
+size = Vector3(1, 1, 0.05)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_g2gmo"]
+render_priority = 0
+shader = ExtResource("5_7mbro")
+shader_parameter/texture_albedo = ExtResource("2_uacia")
+shader_parameter/normal_map = ExtResource("5_44saj")
 shader_parameter/roughness = 0.634
 
 [node name="Node3D" type="Node3D" unique_id=1243825431]
@@ -364,6 +398,8 @@ script = ExtResource("1_yk7ts")
 Wall = ExtResource("2_uacia")
 Floor = ExtResource("3_yk7ts")
 Ceiling = ExtResource("4_ajshl")
+Wall_Normal = ExtResource("5_44saj")
+Ceiling_Normal = ExtResource("6_7mbro")
 Wall_Roughness = 0.634
 Floor_Roughness = 0.752
 Ceil_Roughness = 0.615
@@ -372,33 +408,15 @@ Width_X = 4
 Width_Z = 4
 Shaded = true
 
-[node name="Floor" type="Node3D" parent="Node3D" unique_id=1649235396 node_paths=PackedStringArray("Sprite")]
+[node name="Floor" type="Node3D" parent="Node3D" unique_id=367602667 node_paths=PackedStringArray("Sprite")]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0.5, 0, 0.5)
 script = ExtResource("6_ff6ho")
-Sprite = NodePath("@Sprite3D@23271")
+Sprite = NodePath("@Sprite3D@23949")
 shaded = true
 shader = ExtResource("5_7mbro")
 metadata/_edit_group_ = true
 
-[node name="@Sprite3D@23271" type="Sprite3D" parent="Node3D/Floor" unique_id=1372053579]
-material_override = SubResource("ShaderMaterial_7mbro")
-pixel_size = 0.013333334
-shaded = true
-double_sided = false
-texture_filter = 0
-texture = ExtResource("3_yk7ts")
-script = ExtResource("7_7yos8")
-roughness = 0.752
-
-[node name="Floor2" type="Node3D" parent="Node3D" unique_id=419794331 node_paths=PackedStringArray("Sprite")]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0.5, 0, 1.5)
-script = ExtResource("6_ff6ho")
-Sprite = NodePath("@Sprite3D@23273")
-shaded = true
-shader = ExtResource("5_7mbro")
-metadata/_edit_group_ = true
-
-[node name="@Sprite3D@23273" type="Sprite3D" parent="Node3D/Floor2" unique_id=103592833]
+[node name="@Sprite3D@23949" type="Sprite3D" parent="Node3D/Floor" unique_id=450897226]
 material_override = SubResource("ShaderMaterial_ff6ho")
 pixel_size = 0.013333334
 shaded = true
@@ -408,15 +426,15 @@ texture = ExtResource("3_yk7ts")
 script = ExtResource("7_7yos8")
 roughness = 0.752
 
-[node name="Floor3" type="Node3D" parent="Node3D" unique_id=1378610282 node_paths=PackedStringArray("Sprite")]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0.5, 0, 2.5)
+[node name="Floor2" type="Node3D" parent="Node3D" unique_id=1441437886 node_paths=PackedStringArray("Sprite")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0.5, 0, 1.5)
 script = ExtResource("6_ff6ho")
-Sprite = NodePath("@Sprite3D@23275")
+Sprite = NodePath("@Sprite3D@23951")
 shaded = true
 shader = ExtResource("5_7mbro")
 metadata/_edit_group_ = true
 
-[node name="@Sprite3D@23275" type="Sprite3D" parent="Node3D/Floor3" unique_id=247723632]
+[node name="@Sprite3D@23951" type="Sprite3D" parent="Node3D/Floor2" unique_id=1543862617]
 material_override = SubResource("ShaderMaterial_7yos8")
 pixel_size = 0.013333334
 shaded = true
@@ -426,15 +444,15 @@ texture = ExtResource("3_yk7ts")
 script = ExtResource("7_7yos8")
 roughness = 0.752
 
-[node name="Floor4" type="Node3D" parent="Node3D" unique_id=1079798343 node_paths=PackedStringArray("Sprite")]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0.5, 0, 3.5)
+[node name="Floor3" type="Node3D" parent="Node3D" unique_id=1578779359 node_paths=PackedStringArray("Sprite")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0.5, 0, 2.5)
 script = ExtResource("6_ff6ho")
-Sprite = NodePath("@Sprite3D@23277")
+Sprite = NodePath("@Sprite3D@23953")
 shaded = true
 shader = ExtResource("5_7mbro")
 metadata/_edit_group_ = true
 
-[node name="@Sprite3D@23277" type="Sprite3D" parent="Node3D/Floor4" unique_id=1916119423]
+[node name="@Sprite3D@23953" type="Sprite3D" parent="Node3D/Floor3" unique_id=491045458]
 material_override = SubResource("ShaderMaterial_5jxlq")
 pixel_size = 0.013333334
 shaded = true
@@ -444,15 +462,15 @@ texture = ExtResource("3_yk7ts")
 script = ExtResource("7_7yos8")
 roughness = 0.752
 
-[node name="Floor5" type="Node3D" parent="Node3D" unique_id=695853138 node_paths=PackedStringArray("Sprite")]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 1.5, 0, 0.5)
+[node name="Floor4" type="Node3D" parent="Node3D" unique_id=613459388 node_paths=PackedStringArray("Sprite")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0.5, 0, 3.5)
 script = ExtResource("6_ff6ho")
-Sprite = NodePath("@Sprite3D@23279")
+Sprite = NodePath("@Sprite3D@23955")
 shaded = true
 shader = ExtResource("5_7mbro")
 metadata/_edit_group_ = true
 
-[node name="@Sprite3D@23279" type="Sprite3D" parent="Node3D/Floor5" unique_id=545715660]
+[node name="@Sprite3D@23955" type="Sprite3D" parent="Node3D/Floor4" unique_id=1648566351]
 material_override = SubResource("ShaderMaterial_xrtyr")
 pixel_size = 0.013333334
 shaded = true
@@ -462,15 +480,15 @@ texture = ExtResource("3_yk7ts")
 script = ExtResource("7_7yos8")
 roughness = 0.752
 
-[node name="Floor6" type="Node3D" parent="Node3D" unique_id=1028524476 node_paths=PackedStringArray("Sprite")]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 1.5, 0, 1.5)
+[node name="Floor5" type="Node3D" parent="Node3D" unique_id=1521580267 node_paths=PackedStringArray("Sprite")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 1.5, 0, 0.5)
 script = ExtResource("6_ff6ho")
-Sprite = NodePath("@Sprite3D@23281")
+Sprite = NodePath("@Sprite3D@23957")
 shaded = true
 shader = ExtResource("5_7mbro")
 metadata/_edit_group_ = true
 
-[node name="@Sprite3D@23281" type="Sprite3D" parent="Node3D/Floor6" unique_id=1371190663]
+[node name="@Sprite3D@23957" type="Sprite3D" parent="Node3D/Floor5" unique_id=951871837]
 material_override = SubResource("ShaderMaterial_daiq8")
 pixel_size = 0.013333334
 shaded = true
@@ -480,15 +498,15 @@ texture = ExtResource("3_yk7ts")
 script = ExtResource("7_7yos8")
 roughness = 0.752
 
-[node name="Floor7" type="Node3D" parent="Node3D" unique_id=1725169592 node_paths=PackedStringArray("Sprite")]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 1.5, 0, 2.5)
+[node name="Floor6" type="Node3D" parent="Node3D" unique_id=1226808368 node_paths=PackedStringArray("Sprite")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 1.5, 0, 1.5)
 script = ExtResource("6_ff6ho")
-Sprite = NodePath("@Sprite3D@23283")
+Sprite = NodePath("@Sprite3D@23959")
 shaded = true
 shader = ExtResource("5_7mbro")
 metadata/_edit_group_ = true
 
-[node name="@Sprite3D@23283" type="Sprite3D" parent="Node3D/Floor7" unique_id=1125893685]
+[node name="@Sprite3D@23959" type="Sprite3D" parent="Node3D/Floor6" unique_id=1133456]
 material_override = SubResource("ShaderMaterial_c6rvn")
 pixel_size = 0.013333334
 shaded = true
@@ -498,15 +516,15 @@ texture = ExtResource("3_yk7ts")
 script = ExtResource("7_7yos8")
 roughness = 0.752
 
-[node name="Floor8" type="Node3D" parent="Node3D" unique_id=2084965665 node_paths=PackedStringArray("Sprite")]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 1.5, 0, 3.5)
+[node name="Floor7" type="Node3D" parent="Node3D" unique_id=151580339 node_paths=PackedStringArray("Sprite")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 1.5, 0, 2.5)
 script = ExtResource("6_ff6ho")
-Sprite = NodePath("@Sprite3D@23285")
+Sprite = NodePath("@Sprite3D@23961")
 shaded = true
 shader = ExtResource("5_7mbro")
 metadata/_edit_group_ = true
 
-[node name="@Sprite3D@23285" type="Sprite3D" parent="Node3D/Floor8" unique_id=1650353834]
+[node name="@Sprite3D@23961" type="Sprite3D" parent="Node3D/Floor7" unique_id=2090677231]
 material_override = SubResource("ShaderMaterial_n74k2")
 pixel_size = 0.013333334
 shaded = true
@@ -516,15 +534,15 @@ texture = ExtResource("3_yk7ts")
 script = ExtResource("7_7yos8")
 roughness = 0.752
 
-[node name="Floor9" type="Node3D" parent="Node3D" unique_id=1339321592 node_paths=PackedStringArray("Sprite")]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 2.5, 0, 0.5)
+[node name="Floor8" type="Node3D" parent="Node3D" unique_id=2012614555 node_paths=PackedStringArray("Sprite")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 1.5, 0, 3.5)
 script = ExtResource("6_ff6ho")
-Sprite = NodePath("@Sprite3D@23287")
+Sprite = NodePath("@Sprite3D@23963")
 shaded = true
 shader = ExtResource("5_7mbro")
 metadata/_edit_group_ = true
 
-[node name="@Sprite3D@23287" type="Sprite3D" parent="Node3D/Floor9" unique_id=209428356]
+[node name="@Sprite3D@23963" type="Sprite3D" parent="Node3D/Floor8" unique_id=108516814]
 material_override = SubResource("ShaderMaterial_si7kk")
 pixel_size = 0.013333334
 shaded = true
@@ -534,15 +552,15 @@ texture = ExtResource("3_yk7ts")
 script = ExtResource("7_7yos8")
 roughness = 0.752
 
-[node name="Floor10" type="Node3D" parent="Node3D" unique_id=2041416009 node_paths=PackedStringArray("Sprite")]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 2.5, 0, 1.5)
+[node name="Floor9" type="Node3D" parent="Node3D" unique_id=1658932748 node_paths=PackedStringArray("Sprite")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 2.5, 0, 0.5)
 script = ExtResource("6_ff6ho")
-Sprite = NodePath("@Sprite3D@23289")
+Sprite = NodePath("@Sprite3D@23965")
 shaded = true
 shader = ExtResource("5_7mbro")
 metadata/_edit_group_ = true
 
-[node name="@Sprite3D@23289" type="Sprite3D" parent="Node3D/Floor10" unique_id=765267986]
+[node name="@Sprite3D@23965" type="Sprite3D" parent="Node3D/Floor9" unique_id=1057198104]
 material_override = SubResource("ShaderMaterial_pn65j")
 pixel_size = 0.013333334
 shaded = true
@@ -552,15 +570,15 @@ texture = ExtResource("3_yk7ts")
 script = ExtResource("7_7yos8")
 roughness = 0.752
 
-[node name="Floor11" type="Node3D" parent="Node3D" unique_id=1550157257 node_paths=PackedStringArray("Sprite")]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 2.5, 0, 2.5)
+[node name="Floor10" type="Node3D" parent="Node3D" unique_id=1639245539 node_paths=PackedStringArray("Sprite")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 2.5, 0, 1.5)
 script = ExtResource("6_ff6ho")
-Sprite = NodePath("@Sprite3D@23291")
+Sprite = NodePath("@Sprite3D@23967")
 shaded = true
 shader = ExtResource("5_7mbro")
 metadata/_edit_group_ = true
 
-[node name="@Sprite3D@23291" type="Sprite3D" parent="Node3D/Floor11" unique_id=630541484]
+[node name="@Sprite3D@23967" type="Sprite3D" parent="Node3D/Floor10" unique_id=1424899673]
 material_override = SubResource("ShaderMaterial_5f8cm")
 pixel_size = 0.013333334
 shaded = true
@@ -570,15 +588,15 @@ texture = ExtResource("3_yk7ts")
 script = ExtResource("7_7yos8")
 roughness = 0.752
 
-[node name="Floor12" type="Node3D" parent="Node3D" unique_id=845447183 node_paths=PackedStringArray("Sprite")]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 2.5, 0, 3.5)
+[node name="Floor11" type="Node3D" parent="Node3D" unique_id=836845308 node_paths=PackedStringArray("Sprite")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 2.5, 0, 2.5)
 script = ExtResource("6_ff6ho")
-Sprite = NodePath("@Sprite3D@23293")
+Sprite = NodePath("@Sprite3D@23969")
 shaded = true
 shader = ExtResource("5_7mbro")
 metadata/_edit_group_ = true
 
-[node name="@Sprite3D@23293" type="Sprite3D" parent="Node3D/Floor12" unique_id=1014948780]
+[node name="@Sprite3D@23969" type="Sprite3D" parent="Node3D/Floor11" unique_id=782077627]
 material_override = SubResource("ShaderMaterial_gm488")
 pixel_size = 0.013333334
 shaded = true
@@ -588,15 +606,15 @@ texture = ExtResource("3_yk7ts")
 script = ExtResource("7_7yos8")
 roughness = 0.752
 
-[node name="Floor13" type="Node3D" parent="Node3D" unique_id=1242532662 node_paths=PackedStringArray("Sprite")]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 3.5, 0, 0.5)
+[node name="Floor12" type="Node3D" parent="Node3D" unique_id=1891179281 node_paths=PackedStringArray("Sprite")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 2.5, 0, 3.5)
 script = ExtResource("6_ff6ho")
-Sprite = NodePath("@Sprite3D@23295")
+Sprite = NodePath("@Sprite3D@23971")
 shaded = true
 shader = ExtResource("5_7mbro")
 metadata/_edit_group_ = true
 
-[node name="@Sprite3D@23295" type="Sprite3D" parent="Node3D/Floor13" unique_id=1934097250]
+[node name="@Sprite3D@23971" type="Sprite3D" parent="Node3D/Floor12" unique_id=177109359]
 material_override = SubResource("ShaderMaterial_kay4s")
 pixel_size = 0.013333334
 shaded = true
@@ -606,15 +624,15 @@ texture = ExtResource("3_yk7ts")
 script = ExtResource("7_7yos8")
 roughness = 0.752
 
-[node name="Floor14" type="Node3D" parent="Node3D" unique_id=68288387 node_paths=PackedStringArray("Sprite")]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 3.5, 0, 1.5)
+[node name="Floor13" type="Node3D" parent="Node3D" unique_id=374430359 node_paths=PackedStringArray("Sprite")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 3.5, 0, 0.5)
 script = ExtResource("6_ff6ho")
-Sprite = NodePath("@Sprite3D@23297")
+Sprite = NodePath("@Sprite3D@23973")
 shaded = true
 shader = ExtResource("5_7mbro")
 metadata/_edit_group_ = true
 
-[node name="@Sprite3D@23297" type="Sprite3D" parent="Node3D/Floor14" unique_id=1509589442]
+[node name="@Sprite3D@23973" type="Sprite3D" parent="Node3D/Floor13" unique_id=1620190074]
 material_override = SubResource("ShaderMaterial_j7bvy")
 pixel_size = 0.013333334
 shaded = true
@@ -624,15 +642,15 @@ texture = ExtResource("3_yk7ts")
 script = ExtResource("7_7yos8")
 roughness = 0.752
 
-[node name="Floor15" type="Node3D" parent="Node3D" unique_id=652176692 node_paths=PackedStringArray("Sprite")]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 3.5, 0, 2.5)
+[node name="Floor14" type="Node3D" parent="Node3D" unique_id=145026682 node_paths=PackedStringArray("Sprite")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 3.5, 0, 1.5)
 script = ExtResource("6_ff6ho")
-Sprite = NodePath("@Sprite3D@23299")
+Sprite = NodePath("@Sprite3D@23975")
 shaded = true
 shader = ExtResource("5_7mbro")
 metadata/_edit_group_ = true
 
-[node name="@Sprite3D@23299" type="Sprite3D" parent="Node3D/Floor15" unique_id=550336502]
+[node name="@Sprite3D@23975" type="Sprite3D" parent="Node3D/Floor14" unique_id=1078285882]
 material_override = SubResource("ShaderMaterial_1dqgb")
 pixel_size = 0.013333334
 shaded = true
@@ -642,15 +660,15 @@ texture = ExtResource("3_yk7ts")
 script = ExtResource("7_7yos8")
 roughness = 0.752
 
-[node name="Floor16" type="Node3D" parent="Node3D" unique_id=586242897 node_paths=PackedStringArray("Sprite")]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 3.5, 0, 3.5)
+[node name="Floor15" type="Node3D" parent="Node3D" unique_id=270223373 node_paths=PackedStringArray("Sprite")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 3.5, 0, 2.5)
 script = ExtResource("6_ff6ho")
-Sprite = NodePath("@Sprite3D@23301")
+Sprite = NodePath("@Sprite3D@23977")
 shaded = true
 shader = ExtResource("5_7mbro")
 metadata/_edit_group_ = true
 
-[node name="@Sprite3D@23301" type="Sprite3D" parent="Node3D/Floor16" unique_id=689402059]
+[node name="@Sprite3D@23977" type="Sprite3D" parent="Node3D/Floor15" unique_id=240646211]
 material_override = SubResource("ShaderMaterial_y81of")
 pixel_size = 0.013333334
 shaded = true
@@ -660,194 +678,130 @@ texture = ExtResource("3_yk7ts")
 script = ExtResource("7_7yos8")
 roughness = 0.752
 
-[node name="Ceiling" type="Node3D" parent="Node3D" unique_id=1027294593 node_paths=PackedStringArray("Sprite")]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0.5, 1, 0.5)
+[node name="Floor16" type="Node3D" parent="Node3D" unique_id=1396442210 node_paths=PackedStringArray("Sprite")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 3.5, 0, 3.5)
 script = ExtResource("6_ff6ho")
-Sprite = NodePath("@Sprite3D@23303")
+Sprite = NodePath("@Sprite3D@23979")
 shaded = true
 shader = ExtResource("5_7mbro")
 metadata/_edit_group_ = true
 
-[node name="@Sprite3D@23303" type="Sprite3D" parent="Node3D/Ceiling" unique_id=380521936]
+[node name="@Sprite3D@23979" type="Sprite3D" parent="Node3D/Floor16" unique_id=1041877382]
 material_override = SubResource("ShaderMaterial_gsk6d")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
 texture_filter = 0
-texture = ExtResource("4_ajshl")
+texture = ExtResource("3_yk7ts")
 script = ExtResource("7_7yos8")
-roughness = 0.615
+roughness = 0.752
 
-[node name="SWall" type="Node3D" parent="Node3D" unique_id=2078177976 node_paths=PackedStringArray("StaticBody", "CollisionShape", "Sprite")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 0.5, 0)
-script = ExtResource("8_5jxlq")
-StaticBody = NodePath("@StaticBody3D@23305")
-CollisionShape = NodePath("@StaticBody3D@23305/@CollisionShape3D@23306")
-Sprite = NodePath("@Sprite3D@23307")
+[node name="Ceiling" type="Node3D" parent="Node3D" unique_id=1365843713 node_paths=PackedStringArray("Sprite")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0.5, 1, 0.5)
+script = ExtResource("6_ff6ho")
+Sprite = NodePath("@Sprite3D@23981")
 shaded = true
 shader = ExtResource("5_7mbro")
 metadata/_edit_group_ = true
 
-[node name="@StaticBody3D@23305" type="StaticBody3D" parent="Node3D/SWall" unique_id=1794140140]
-
-[node name="@CollisionShape3D@23306" type="CollisionShape3D" parent="Node3D/SWall/@StaticBody3D@23305" unique_id=1437010134]
-shape = SubResource("BoxShape3D_2cnsr")
-
-[node name="@Sprite3D@23307" type="Sprite3D" parent="Node3D/SWall" unique_id=1267336519]
+[node name="@Sprite3D@23981" type="Sprite3D" parent="Node3D/Ceiling" unique_id=757591664]
 material_override = SubResource("ShaderMaterial_2cnsr")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
 texture_filter = 0
-texture = ExtResource("2_uacia")
+texture = ExtResource("4_ajshl")
 script = ExtResource("7_7yos8")
-roughness = 0.634
+roughness = 0.615
+normal = ExtResource("6_7mbro")
 
-[node name="EWall" type="Node3D" parent="Node3D" unique_id=1341186668 node_paths=PackedStringArray("StaticBody", "CollisionShape", "Sprite")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0.5, 0.5)
+[node name="SWall" type="Node3D" parent="Node3D" unique_id=1541932965 node_paths=PackedStringArray("StaticBody", "CollisionShape", "Sprite")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 0.5, 0)
 script = ExtResource("8_5jxlq")
-StaticBody = NodePath("@StaticBody3D@23309")
-CollisionShape = NodePath("@StaticBody3D@23309/@CollisionShape3D@23310")
-Sprite = NodePath("@Sprite3D@23311")
+StaticBody = NodePath("@StaticBody3D@23983")
+CollisionShape = NodePath("@StaticBody3D@23983/@CollisionShape3D@23984")
+Sprite = NodePath("@Sprite3D@23985")
 shaded = true
 shader = ExtResource("5_7mbro")
 metadata/_edit_group_ = true
 
-[node name="@StaticBody3D@23309" type="StaticBody3D" parent="Node3D/EWall" unique_id=805065390]
+[node name="@StaticBody3D@23983" type="StaticBody3D" parent="Node3D/SWall" unique_id=1219839432]
 
-[node name="@CollisionShape3D@23310" type="CollisionShape3D" parent="Node3D/EWall/@StaticBody3D@23309" unique_id=52922455]
-shape = SubResource("BoxShape3D_75pfo")
+[node name="@CollisionShape3D@23984" type="CollisionShape3D" parent="Node3D/SWall/@StaticBody3D@23983" unique_id=1006848367]
+shape = SubResource("BoxShape3D_4k8fq")
 
-[node name="@Sprite3D@23311" type="Sprite3D" parent="Node3D/EWall" unique_id=336180692]
-material_override = SubResource("ShaderMaterial_4k8fq")
-pixel_size = 0.013333334
-shaded = true
-double_sided = false
-texture_filter = 0
-texture = ExtResource("2_uacia")
-script = ExtResource("7_7yos8")
-roughness = 0.634
-
-[node name="Ceiling2" type="Node3D" parent="Node3D" unique_id=1899971309 node_paths=PackedStringArray("Sprite")]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0.5, 1, 1.5)
-script = ExtResource("6_ff6ho")
-Sprite = NodePath("@Sprite3D@23313")
-shaded = true
-shader = ExtResource("5_7mbro")
-metadata/_edit_group_ = true
-
-[node name="@Sprite3D@23313" type="Sprite3D" parent="Node3D/Ceiling2" unique_id=1756069101]
+[node name="@Sprite3D@23985" type="Sprite3D" parent="Node3D/SWall" unique_id=126569585]
 material_override = SubResource("ShaderMaterial_75pfo")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
 texture_filter = 0
-texture = ExtResource("4_ajshl")
-script = ExtResource("7_7yos8")
-roughness = 0.615
-
-[node name="EWall2" type="Node3D" parent="Node3D" unique_id=247368247 node_paths=PackedStringArray("StaticBody", "CollisionShape", "Sprite")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0.5, 1.5)
-script = ExtResource("8_5jxlq")
-StaticBody = NodePath("@StaticBody3D@23315")
-CollisionShape = NodePath("@StaticBody3D@23315/@CollisionShape3D@23316")
-Sprite = NodePath("@Sprite3D@23317")
-shaded = true
-shader = ExtResource("5_7mbro")
-metadata/_edit_group_ = true
-
-[node name="@StaticBody3D@23315" type="StaticBody3D" parent="Node3D/EWall2" unique_id=1159203350]
-
-[node name="@CollisionShape3D@23316" type="CollisionShape3D" parent="Node3D/EWall2/@StaticBody3D@23315" unique_id=1743043828]
-shape = SubResource("BoxShape3D_5civd")
-
-[node name="@Sprite3D@23317" type="Sprite3D" parent="Node3D/EWall2" unique_id=183350522]
-material_override = SubResource("ShaderMaterial_gv2t6")
-pixel_size = 0.013333334
-shaded = true
-double_sided = false
-texture_filter = 0
 texture = ExtResource("2_uacia")
 script = ExtResource("7_7yos8")
 roughness = 0.634
+normal = ExtResource("5_44saj")
 
-[node name="Ceiling3" type="Node3D" parent="Node3D" unique_id=625330701 node_paths=PackedStringArray("Sprite")]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0.5, 1, 2.5)
-script = ExtResource("6_ff6ho")
-Sprite = NodePath("@Sprite3D@23319")
+[node name="EWall" type="Node3D" parent="Node3D" unique_id=1145830063 node_paths=PackedStringArray("StaticBody", "CollisionShape", "Sprite")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0.5, 0.5)
+script = ExtResource("8_5jxlq")
+StaticBody = NodePath("@StaticBody3D@23987")
+CollisionShape = NodePath("@StaticBody3D@23987/@CollisionShape3D@23988")
+Sprite = NodePath("@Sprite3D@23989")
 shaded = true
 shader = ExtResource("5_7mbro")
 metadata/_edit_group_ = true
 
-[node name="@Sprite3D@23319" type="Sprite3D" parent="Node3D/Ceiling3" unique_id=1127546696]
+[node name="@StaticBody3D@23987" type="StaticBody3D" parent="Node3D/EWall" unique_id=1373161217]
+
+[node name="@CollisionShape3D@23988" type="CollisionShape3D" parent="Node3D/EWall/@StaticBody3D@23987" unique_id=1917303885]
+shape = SubResource("BoxShape3D_gv2t6")
+
+[node name="@Sprite3D@23989" type="Sprite3D" parent="Node3D/EWall" unique_id=414040014]
 material_override = SubResource("ShaderMaterial_1xwo4")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
 texture_filter = 0
-texture = ExtResource("4_ajshl")
+texture = ExtResource("2_uacia")
 script = ExtResource("7_7yos8")
-roughness = 0.615
+roughness = 0.634
+normal = ExtResource("5_44saj")
 
-[node name="EWall3" type="Node3D" parent="Node3D" unique_id=369868497 node_paths=PackedStringArray("StaticBody", "CollisionShape", "Sprite")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0.5, 2.5)
-script = ExtResource("8_5jxlq")
-StaticBody = NodePath("@StaticBody3D@23321")
-CollisionShape = NodePath("@StaticBody3D@23321/@CollisionShape3D@23322")
-Sprite = NodePath("@Sprite3D@23323")
+[node name="Ceiling2" type="Node3D" parent="Node3D" unique_id=861324113 node_paths=PackedStringArray("Sprite")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0.5, 1, 1.5)
+script = ExtResource("6_ff6ho")
+Sprite = NodePath("@Sprite3D@23991")
 shaded = true
 shader = ExtResource("5_7mbro")
 metadata/_edit_group_ = true
 
-[node name="@StaticBody3D@23321" type="StaticBody3D" parent="Node3D/EWall3" unique_id=1932370345]
-
-[node name="@CollisionShape3D@23322" type="CollisionShape3D" parent="Node3D/EWall3/@StaticBody3D@23321" unique_id=467950086]
-shape = SubResource("BoxShape3D_p8c7m")
-
-[node name="@Sprite3D@23323" type="Sprite3D" parent="Node3D/EWall3" unique_id=341969920]
+[node name="@Sprite3D@23991" type="Sprite3D" parent="Node3D/Ceiling2" unique_id=1020692849]
 material_override = SubResource("ShaderMaterial_5civd")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
 texture_filter = 0
-texture = ExtResource("2_uacia")
-script = ExtResource("7_7yos8")
-roughness = 0.634
-
-[node name="Ceiling4" type="Node3D" parent="Node3D" unique_id=1442732766 node_paths=PackedStringArray("Sprite")]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0.5, 1, 3.5)
-script = ExtResource("6_ff6ho")
-Sprite = NodePath("@Sprite3D@23325")
-shaded = true
-shader = ExtResource("5_7mbro")
-metadata/_edit_group_ = true
-
-[node name="@Sprite3D@23325" type="Sprite3D" parent="Node3D/Ceiling4" unique_id=2044987166]
-material_override = SubResource("ShaderMaterial_mi64w")
-pixel_size = 0.013333334
-shaded = true
-double_sided = false
-texture_filter = 0
 texture = ExtResource("4_ajshl")
 script = ExtResource("7_7yos8")
 roughness = 0.615
+normal = ExtResource("6_7mbro")
 
-[node name="NWall" type="Node3D" parent="Node3D" unique_id=1298023853 node_paths=PackedStringArray("StaticBody", "CollisionShape", "Sprite")]
-transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0.5, 0.5, 4)
+[node name="EWall2" type="Node3D" parent="Node3D" unique_id=982815982 node_paths=PackedStringArray("StaticBody", "CollisionShape", "Sprite")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0.5, 1.5)
 script = ExtResource("8_5jxlq")
-StaticBody = NodePath("@StaticBody3D@23327")
-CollisionShape = NodePath("@StaticBody3D@23327/@CollisionShape3D@23328")
-Sprite = NodePath("@Sprite3D@23329")
+StaticBody = NodePath("@StaticBody3D@23993")
+CollisionShape = NodePath("@StaticBody3D@23993/@CollisionShape3D@23994")
+Sprite = NodePath("@Sprite3D@23995")
 shaded = true
 shader = ExtResource("5_7mbro")
 metadata/_edit_group_ = true
 
-[node name="@StaticBody3D@23327" type="StaticBody3D" parent="Node3D/NWall" unique_id=303493309]
+[node name="@StaticBody3D@23993" type="StaticBody3D" parent="Node3D/EWall2" unique_id=283657269]
 
-[node name="@CollisionShape3D@23328" type="CollisionShape3D" parent="Node3D/NWall/@StaticBody3D@23327" unique_id=93388166]
-shape = SubResource("BoxShape3D_q6ayx")
+[node name="@CollisionShape3D@23994" type="CollisionShape3D" parent="Node3D/EWall2/@StaticBody3D@23993" unique_id=576787231]
+shape = SubResource("BoxShape3D_mi64w")
 
-[node name="@Sprite3D@23329" type="Sprite3D" parent="Node3D/NWall" unique_id=1356631528]
+[node name="@Sprite3D@23995" type="Sprite3D" parent="Node3D/EWall2" unique_id=94784315]
 material_override = SubResource("ShaderMaterial_ds53i")
 pixel_size = 0.013333334
 shaded = true
@@ -856,42 +810,18 @@ texture_filter = 0
 texture = ExtResource("2_uacia")
 script = ExtResource("7_7yos8")
 roughness = 0.634
+normal = ExtResource("5_44saj")
 
-[node name="EWall4" type="Node3D" parent="Node3D" unique_id=181814434 node_paths=PackedStringArray("StaticBody", "CollisionShape", "Sprite")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0.5, 3.5)
-script = ExtResource("8_5jxlq")
-StaticBody = NodePath("@StaticBody3D@23331")
-CollisionShape = NodePath("@StaticBody3D@23331/@CollisionShape3D@23332")
-Sprite = NodePath("@Sprite3D@23333")
-shaded = true
-shader = ExtResource("5_7mbro")
-metadata/_edit_group_ = true
-
-[node name="@StaticBody3D@23331" type="StaticBody3D" parent="Node3D/EWall4" unique_id=1860603747]
-
-[node name="@CollisionShape3D@23332" type="CollisionShape3D" parent="Node3D/EWall4/@StaticBody3D@23331" unique_id=1137159991]
-shape = SubResource("BoxShape3D_s6cx0")
-
-[node name="@Sprite3D@23333" type="Sprite3D" parent="Node3D/EWall4" unique_id=607932637]
-material_override = SubResource("ShaderMaterial_p8c7m")
-pixel_size = 0.013333334
-shaded = true
-double_sided = false
-texture_filter = 0
-texture = ExtResource("2_uacia")
-script = ExtResource("7_7yos8")
-roughness = 0.634
-
-[node name="Ceiling5" type="Node3D" parent="Node3D" unique_id=1564107269 node_paths=PackedStringArray("Sprite")]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 1.5, 1, 0.5)
+[node name="Ceiling3" type="Node3D" parent="Node3D" unique_id=484956308 node_paths=PackedStringArray("Sprite")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0.5, 1, 2.5)
 script = ExtResource("6_ff6ho")
-Sprite = NodePath("@Sprite3D@23335")
+Sprite = NodePath("@Sprite3D@23997")
 shaded = true
 shader = ExtResource("5_7mbro")
 metadata/_edit_group_ = true
 
-[node name="@Sprite3D@23335" type="Sprite3D" parent="Node3D/Ceiling5" unique_id=510606518]
-material_override = SubResource("ShaderMaterial_3ss0b")
+[node name="@Sprite3D@23997" type="Sprite3D" parent="Node3D/Ceiling3" unique_id=1915935817]
+material_override = SubResource("ShaderMaterial_p8c7m")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
@@ -899,23 +829,24 @@ texture_filter = 0
 texture = ExtResource("4_ajshl")
 script = ExtResource("7_7yos8")
 roughness = 0.615
+normal = ExtResource("6_7mbro")
 
-[node name="SWall2" type="Node3D" parent="Node3D" unique_id=1448662271 node_paths=PackedStringArray("StaticBody", "CollisionShape", "Sprite")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5, 0.5, 0)
+[node name="EWall3" type="Node3D" parent="Node3D" unique_id=352269866 node_paths=PackedStringArray("StaticBody", "CollisionShape", "Sprite")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0.5, 2.5)
 script = ExtResource("8_5jxlq")
-StaticBody = NodePath("@StaticBody3D@23337")
-CollisionShape = NodePath("@StaticBody3D@23337/@CollisionShape3D@23338")
-Sprite = NodePath("@Sprite3D@23339")
+StaticBody = NodePath("@StaticBody3D@23999")
+CollisionShape = NodePath("@StaticBody3D@23999/@CollisionShape3D@24000")
+Sprite = NodePath("@Sprite3D@24001")
 shaded = true
 shader = ExtResource("5_7mbro")
 metadata/_edit_group_ = true
 
-[node name="@StaticBody3D@23337" type="StaticBody3D" parent="Node3D/SWall2" unique_id=618636156]
+[node name="@StaticBody3D@23999" type="StaticBody3D" parent="Node3D/EWall3" unique_id=1807082598]
 
-[node name="@CollisionShape3D@23338" type="CollisionShape3D" parent="Node3D/SWall2/@StaticBody3D@23337" unique_id=464204304]
-shape = SubResource("BoxShape3D_335pd")
+[node name="@CollisionShape3D@24000" type="CollisionShape3D" parent="Node3D/EWall3/@StaticBody3D@23999" unique_id=1849600158]
+shape = SubResource("BoxShape3D_3ss0b")
 
-[node name="@Sprite3D@23339" type="Sprite3D" parent="Node3D/SWall2" unique_id=1895986754]
+[node name="@Sprite3D@24001" type="Sprite3D" parent="Node3D/EWall3" unique_id=1601680170]
 material_override = SubResource("ShaderMaterial_mftsw")
 pixel_size = 0.013333334
 shaded = true
@@ -924,16 +855,17 @@ texture_filter = 0
 texture = ExtResource("2_uacia")
 script = ExtResource("7_7yos8")
 roughness = 0.634
+normal = ExtResource("5_44saj")
 
-[node name="Ceiling6" type="Node3D" parent="Node3D" unique_id=810356961 node_paths=PackedStringArray("Sprite")]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 1.5, 1, 1.5)
+[node name="Ceiling4" type="Node3D" parent="Node3D" unique_id=607000722 node_paths=PackedStringArray("Sprite")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0.5, 1, 3.5)
 script = ExtResource("6_ff6ho")
-Sprite = NodePath("@Sprite3D@23341")
+Sprite = NodePath("@Sprite3D@24003")
 shaded = true
 shader = ExtResource("5_7mbro")
 metadata/_edit_group_ = true
 
-[node name="@Sprite3D@23341" type="Sprite3D" parent="Node3D/Ceiling6" unique_id=745095984]
+[node name="@Sprite3D@24003" type="Sprite3D" parent="Node3D/Ceiling4" unique_id=2080848629]
 material_override = SubResource("ShaderMaterial_q6ayx")
 pixel_size = 0.013333334
 shaded = true
@@ -942,103 +874,96 @@ texture_filter = 0
 texture = ExtResource("4_ajshl")
 script = ExtResource("7_7yos8")
 roughness = 0.615
+normal = ExtResource("6_7mbro")
 
-[node name="Ceiling7" type="Node3D" parent="Node3D" unique_id=36548919 node_paths=PackedStringArray("Sprite")]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 1.5, 1, 2.5)
-script = ExtResource("6_ff6ho")
-Sprite = NodePath("@Sprite3D@23343")
+[node name="NWall" type="Node3D" parent="Node3D" unique_id=1224132669 node_paths=PackedStringArray("StaticBody", "CollisionShape", "Sprite")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0.5, 0.5, 4)
+script = ExtResource("8_5jxlq")
+StaticBody = NodePath("@StaticBody3D@24005")
+CollisionShape = NodePath("@StaticBody3D@24005/@CollisionShape3D@24006")
+Sprite = NodePath("@Sprite3D@24007")
 shaded = true
 shader = ExtResource("5_7mbro")
 metadata/_edit_group_ = true
 
-[node name="@Sprite3D@23343" type="Sprite3D" parent="Node3D/Ceiling7" unique_id=1402798141]
-material_override = SubResource("ShaderMaterial_iq7xp")
-pixel_size = 0.013333334
-shaded = true
-double_sided = false
-texture_filter = 0
-texture = ExtResource("4_ajshl")
-script = ExtResource("7_7yos8")
-roughness = 0.615
+[node name="@StaticBody3D@24005" type="StaticBody3D" parent="Node3D/NWall" unique_id=1046592340]
 
-[node name="Ceiling8" type="Node3D" parent="Node3D" unique_id=1261049521 node_paths=PackedStringArray("Sprite")]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 1.5, 1, 3.5)
-script = ExtResource("6_ff6ho")
-Sprite = NodePath("@Sprite3D@23345")
-shaded = true
-shader = ExtResource("5_7mbro")
-metadata/_edit_group_ = true
+[node name="@CollisionShape3D@24006" type="CollisionShape3D" parent="Node3D/NWall/@StaticBody3D@24005" unique_id=1186006118]
+shape = SubResource("BoxShape3D_iq7xp")
 
-[node name="@Sprite3D@23345" type="Sprite3D" parent="Node3D/Ceiling8" unique_id=1226381328]
+[node name="@Sprite3D@24007" type="Sprite3D" parent="Node3D/NWall" unique_id=1879954999]
 material_override = SubResource("ShaderMaterial_s6cx0")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
 texture_filter = 0
-texture = ExtResource("4_ajshl")
-script = ExtResource("7_7yos8")
-roughness = 0.615
-
-[node name="NWall2" type="Node3D" parent="Node3D" unique_id=1684796123 node_paths=PackedStringArray("StaticBody", "CollisionShape", "Sprite")]
-transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 1.5, 0.5, 4)
-script = ExtResource("8_5jxlq")
-StaticBody = NodePath("@StaticBody3D@23347")
-CollisionShape = NodePath("@StaticBody3D@23347/@CollisionShape3D@23348")
-Sprite = NodePath("@Sprite3D@23349")
-shaded = true
-shader = ExtResource("5_7mbro")
-metadata/_edit_group_ = true
-
-[node name="@StaticBody3D@23347" type="StaticBody3D" parent="Node3D/NWall2" unique_id=1802768766]
-
-[node name="@CollisionShape3D@23348" type="CollisionShape3D" parent="Node3D/NWall2/@StaticBody3D@23347" unique_id=816780892]
-shape = SubResource("BoxShape3D_n11rl")
-
-[node name="@Sprite3D@23349" type="Sprite3D" parent="Node3D/NWall2" unique_id=988070351]
-material_override = SubResource("ShaderMaterial_emonu")
-pixel_size = 0.013333334
-shaded = true
-double_sided = false
-texture_filter = 0
 texture = ExtResource("2_uacia")
 script = ExtResource("7_7yos8")
 roughness = 0.634
+normal = ExtResource("5_44saj")
 
-[node name="Ceiling9" type="Node3D" parent="Node3D" unique_id=190008657 node_paths=PackedStringArray("Sprite")]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 2.5, 1, 0.5)
-script = ExtResource("6_ff6ho")
-Sprite = NodePath("@Sprite3D@23351")
+[node name="EWall4" type="Node3D" parent="Node3D" unique_id=1748571913 node_paths=PackedStringArray("StaticBody", "CollisionShape", "Sprite")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0.5, 3.5)
+script = ExtResource("8_5jxlq")
+StaticBody = NodePath("@StaticBody3D@24009")
+CollisionShape = NodePath("@StaticBody3D@24009/@CollisionShape3D@24010")
+Sprite = NodePath("@Sprite3D@24011")
 shaded = true
 shader = ExtResource("5_7mbro")
 metadata/_edit_group_ = true
 
-[node name="@Sprite3D@23351" type="Sprite3D" parent="Node3D/Ceiling9" unique_id=1517310627]
+[node name="@StaticBody3D@24009" type="StaticBody3D" parent="Node3D/EWall4" unique_id=450279462]
+
+[node name="@CollisionShape3D@24010" type="CollisionShape3D" parent="Node3D/EWall4/@StaticBody3D@24009" unique_id=2115519291]
+shape = SubResource("BoxShape3D_emonu")
+
+[node name="@Sprite3D@24011" type="Sprite3D" parent="Node3D/EWall4" unique_id=956483900]
 material_override = SubResource("ShaderMaterial_pdwa4")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
 texture_filter = 0
-texture = ExtResource("4_ajshl")
+texture = ExtResource("2_uacia")
 script = ExtResource("7_7yos8")
-roughness = 0.615
+roughness = 0.634
+normal = ExtResource("5_44saj")
 
-[node name="SWall3" type="Node3D" parent="Node3D" unique_id=1715729698 node_paths=PackedStringArray("StaticBody", "CollisionShape", "Sprite")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.5, 0.5, 0)
-script = ExtResource("8_5jxlq")
-StaticBody = NodePath("@StaticBody3D@23353")
-CollisionShape = NodePath("@StaticBody3D@23353/@CollisionShape3D@23354")
-Sprite = NodePath("@Sprite3D@23355")
+[node name="Ceiling5" type="Node3D" parent="Node3D" unique_id=1836862425 node_paths=PackedStringArray("Sprite")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 1.5, 1, 0.5)
+script = ExtResource("6_ff6ho")
+Sprite = NodePath("@Sprite3D@24013")
 shaded = true
 shader = ExtResource("5_7mbro")
 metadata/_edit_group_ = true
 
-[node name="@StaticBody3D@23353" type="StaticBody3D" parent="Node3D/SWall3" unique_id=601526698]
-
-[node name="@CollisionShape3D@23354" type="CollisionShape3D" parent="Node3D/SWall3/@StaticBody3D@23353" unique_id=567319900]
-shape = SubResource("BoxShape3D_35prk")
-
-[node name="@Sprite3D@23355" type="Sprite3D" parent="Node3D/SWall3" unique_id=1449377739]
+[node name="@Sprite3D@24013" type="Sprite3D" parent="Node3D/Ceiling5" unique_id=1251774309]
 material_override = SubResource("ShaderMaterial_335pd")
+pixel_size = 0.013333334
+shaded = true
+double_sided = false
+texture_filter = 0
+texture = ExtResource("4_ajshl")
+script = ExtResource("7_7yos8")
+roughness = 0.615
+normal = ExtResource("6_7mbro")
+
+[node name="SWall2" type="Node3D" parent="Node3D" unique_id=542001719 node_paths=PackedStringArray("StaticBody", "CollisionShape", "Sprite")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5, 0.5, 0)
+script = ExtResource("8_5jxlq")
+StaticBody = NodePath("@StaticBody3D@24015")
+CollisionShape = NodePath("@StaticBody3D@24015/@CollisionShape3D@24016")
+Sprite = NodePath("@Sprite3D@24017")
+shaded = true
+shader = ExtResource("5_7mbro")
+metadata/_edit_group_ = true
+
+[node name="@StaticBody3D@24015" type="StaticBody3D" parent="Node3D/SWall2" unique_id=1574330327]
+
+[node name="@CollisionShape3D@24016" type="CollisionShape3D" parent="Node3D/SWall2/@StaticBody3D@24015" unique_id=1647442455]
+shape = SubResource("BoxShape3D_376r3")
+
+[node name="@Sprite3D@24017" type="Sprite3D" parent="Node3D/SWall2" unique_id=1824695907]
+material_override = SubResource("ShaderMaterial_xsg57")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
@@ -1046,52 +971,17 @@ texture_filter = 0
 texture = ExtResource("2_uacia")
 script = ExtResource("7_7yos8")
 roughness = 0.634
+normal = ExtResource("5_44saj")
 
-[node name="Ceiling10" type="Node3D" parent="Node3D" unique_id=445259130 node_paths=PackedStringArray("Sprite")]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 2.5, 1, 1.5)
+[node name="Ceiling6" type="Node3D" parent="Node3D" unique_id=516154236 node_paths=PackedStringArray("Sprite")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 1.5, 1, 1.5)
 script = ExtResource("6_ff6ho")
-Sprite = NodePath("@Sprite3D@23357")
+Sprite = NodePath("@Sprite3D@24019")
 shaded = true
 shader = ExtResource("5_7mbro")
 metadata/_edit_group_ = true
 
-[node name="@Sprite3D@23357" type="Sprite3D" parent="Node3D/Ceiling10" unique_id=2054315624]
-material_override = SubResource("ShaderMaterial_376r3")
-pixel_size = 0.013333334
-shaded = true
-double_sided = false
-texture_filter = 0
-texture = ExtResource("4_ajshl")
-script = ExtResource("7_7yos8")
-roughness = 0.615
-
-[node name="Ceiling11" type="Node3D" parent="Node3D" unique_id=807042908 node_paths=PackedStringArray("Sprite")]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 2.5, 1, 2.5)
-script = ExtResource("6_ff6ho")
-Sprite = NodePath("@Sprite3D@23359")
-shaded = true
-shader = ExtResource("5_7mbro")
-metadata/_edit_group_ = true
-
-[node name="@Sprite3D@23359" type="Sprite3D" parent="Node3D/Ceiling11" unique_id=331518308]
-material_override = SubResource("ShaderMaterial_xsg57")
-pixel_size = 0.013333334
-shaded = true
-double_sided = false
-texture_filter = 0
-texture = ExtResource("4_ajshl")
-script = ExtResource("7_7yos8")
-roughness = 0.615
-
-[node name="Ceiling12" type="Node3D" parent="Node3D" unique_id=827061937 node_paths=PackedStringArray("Sprite")]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 2.5, 1, 3.5)
-script = ExtResource("6_ff6ho")
-Sprite = NodePath("@Sprite3D@23361")
-shaded = true
-shader = ExtResource("5_7mbro")
-metadata/_edit_group_ = true
-
-[node name="@Sprite3D@23361" type="Sprite3D" parent="Node3D/Ceiling12" unique_id=2084374807]
+[node name="@Sprite3D@24019" type="Sprite3D" parent="Node3D/Ceiling6" unique_id=138388590]
 material_override = SubResource("ShaderMaterial_qx18j")
 pixel_size = 0.013333334
 shaded = true
@@ -1100,41 +990,36 @@ texture_filter = 0
 texture = ExtResource("4_ajshl")
 script = ExtResource("7_7yos8")
 roughness = 0.615
+normal = ExtResource("6_7mbro")
 
-[node name="NWall3" type="Node3D" parent="Node3D" unique_id=898206075 node_paths=PackedStringArray("StaticBody", "CollisionShape", "Sprite")]
-transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 2.5, 0.5, 4)
-script = ExtResource("8_5jxlq")
-StaticBody = NodePath("@StaticBody3D@23363")
-CollisionShape = NodePath("@StaticBody3D@23363/@CollisionShape3D@23364")
-Sprite = NodePath("@Sprite3D@23365")
+[node name="Ceiling7" type="Node3D" parent="Node3D" unique_id=1097495290 node_paths=PackedStringArray("Sprite")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 1.5, 1, 2.5)
+script = ExtResource("6_ff6ho")
+Sprite = NodePath("@Sprite3D@24021")
 shaded = true
 shader = ExtResource("5_7mbro")
 metadata/_edit_group_ = true
 
-[node name="@StaticBody3D@23363" type="StaticBody3D" parent="Node3D/NWall3" unique_id=793279334]
-
-[node name="@CollisionShape3D@23364" type="CollisionShape3D" parent="Node3D/NWall3/@StaticBody3D@23363" unique_id=200220591]
-shape = SubResource("BoxShape3D_eixnv")
-
-[node name="@Sprite3D@23365" type="Sprite3D" parent="Node3D/NWall3" unique_id=1595594914]
+[node name="@Sprite3D@24021" type="Sprite3D" parent="Node3D/Ceiling7" unique_id=541617700]
 material_override = SubResource("ShaderMaterial_cgmg2")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
 texture_filter = 0
-texture = ExtResource("2_uacia")
+texture = ExtResource("4_ajshl")
 script = ExtResource("7_7yos8")
-roughness = 0.634
+roughness = 0.615
+normal = ExtResource("6_7mbro")
 
-[node name="Ceiling13" type="Node3D" parent="Node3D" unique_id=167866135 node_paths=PackedStringArray("Sprite")]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 3.5, 1, 0.5)
+[node name="Ceiling8" type="Node3D" parent="Node3D" unique_id=116507293 node_paths=PackedStringArray("Sprite")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 1.5, 1, 3.5)
 script = ExtResource("6_ff6ho")
-Sprite = NodePath("@Sprite3D@23367")
+Sprite = NodePath("@Sprite3D@24023")
 shaded = true
 shader = ExtResource("5_7mbro")
 metadata/_edit_group_ = true
 
-[node name="@Sprite3D@23367" type="Sprite3D" parent="Node3D/Ceiling13" unique_id=1682049346]
+[node name="@Sprite3D@24023" type="Sprite3D" parent="Node3D/Ceiling8" unique_id=456282074]
 material_override = SubResource("ShaderMaterial_n11rl")
 pixel_size = 0.013333334
 shaded = true
@@ -1143,48 +1028,24 @@ texture_filter = 0
 texture = ExtResource("4_ajshl")
 script = ExtResource("7_7yos8")
 roughness = 0.615
+normal = ExtResource("6_7mbro")
 
-[node name="SWall4" type="Node3D" parent="Node3D" unique_id=1199050559 node_paths=PackedStringArray("StaticBody", "CollisionShape", "Sprite")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.5, 0.5, 0)
+[node name="NWall2" type="Node3D" parent="Node3D" unique_id=460091219 node_paths=PackedStringArray("StaticBody", "CollisionShape", "Sprite")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 1.5, 0.5, 4)
 script = ExtResource("8_5jxlq")
-StaticBody = NodePath("@StaticBody3D@23369")
-CollisionShape = NodePath("@StaticBody3D@23369/@CollisionShape3D@23370")
-Sprite = NodePath("@Sprite3D@23371")
+StaticBody = NodePath("@StaticBody3D@24025")
+CollisionShape = NodePath("@StaticBody3D@24025/@CollisionShape3D@24026")
+Sprite = NodePath("@Sprite3D@24027")
 shaded = true
 shader = ExtResource("5_7mbro")
 metadata/_edit_group_ = true
 
-[node name="@StaticBody3D@23369" type="StaticBody3D" parent="Node3D/SWall4" unique_id=1553323382]
+[node name="@StaticBody3D@24025" type="StaticBody3D" parent="Node3D/NWall2" unique_id=2113953132]
 
-[node name="@CollisionShape3D@23370" type="CollisionShape3D" parent="Node3D/SWall4/@StaticBody3D@23369" unique_id=1517846759]
-shape = SubResource("BoxShape3D_vqdru")
+[node name="@CollisionShape3D@24026" type="CollisionShape3D" parent="Node3D/NWall2/@StaticBody3D@24025" unique_id=809093722]
+shape = SubResource("BoxShape3D_y8o6s")
 
-[node name="@Sprite3D@23371" type="Sprite3D" parent="Node3D/SWall4" unique_id=803918191]
-material_override = SubResource("ShaderMaterial_y8o6s")
-pixel_size = 0.013333334
-shaded = true
-double_sided = false
-texture_filter = 0
-texture = ExtResource("2_uacia")
-script = ExtResource("7_7yos8")
-roughness = 0.634
-
-[node name="WWall" type="Node3D" parent="Node3D" unique_id=1276336874 node_paths=PackedStringArray("StaticBody", "CollisionShape", "Sprite")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 4, 0.5, 0.5)
-script = ExtResource("8_5jxlq")
-StaticBody = NodePath("@StaticBody3D@23373")
-CollisionShape = NodePath("@StaticBody3D@23373/@CollisionShape3D@23374")
-Sprite = NodePath("@Sprite3D@23375")
-shaded = true
-shader = ExtResource("5_7mbro")
-metadata/_edit_group_ = true
-
-[node name="@StaticBody3D@23373" type="StaticBody3D" parent="Node3D/WWall" unique_id=904449075]
-
-[node name="@CollisionShape3D@23374" type="CollisionShape3D" parent="Node3D/WWall/@StaticBody3D@23373" unique_id=381807023]
-shape = SubResource("BoxShape3D_tbman")
-
-[node name="@Sprite3D@23375" type="Sprite3D" parent="Node3D/WWall" unique_id=726250633]
+[node name="@Sprite3D@24027" type="Sprite3D" parent="Node3D/NWall2" unique_id=10626783]
 material_override = SubResource("ShaderMaterial_1urli")
 pixel_size = 0.013333334
 shaded = true
@@ -1193,16 +1054,17 @@ texture_filter = 0
 texture = ExtResource("2_uacia")
 script = ExtResource("7_7yos8")
 roughness = 0.634
+normal = ExtResource("5_44saj")
 
-[node name="Ceiling14" type="Node3D" parent="Node3D" unique_id=125613308 node_paths=PackedStringArray("Sprite")]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 3.5, 1, 1.5)
+[node name="Ceiling9" type="Node3D" parent="Node3D" unique_id=2133431823 node_paths=PackedStringArray("Sprite")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 2.5, 1, 0.5)
 script = ExtResource("6_ff6ho")
-Sprite = NodePath("@Sprite3D@23377")
+Sprite = NodePath("@Sprite3D@24029")
 shaded = true
 shader = ExtResource("5_7mbro")
 metadata/_edit_group_ = true
 
-[node name="@Sprite3D@23377" type="Sprite3D" parent="Node3D/Ceiling14" unique_id=1469601760]
+[node name="@Sprite3D@24029" type="Sprite3D" parent="Node3D/Ceiling9" unique_id=1902645118]
 material_override = SubResource("ShaderMaterial_35prk")
 pixel_size = 0.013333334
 shaded = true
@@ -1211,24 +1073,25 @@ texture_filter = 0
 texture = ExtResource("4_ajshl")
 script = ExtResource("7_7yos8")
 roughness = 0.615
+normal = ExtResource("6_7mbro")
 
-[node name="WWall2" type="Node3D" parent="Node3D" unique_id=1547705163 node_paths=PackedStringArray("StaticBody", "CollisionShape", "Sprite")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 4, 0.5, 1.5)
+[node name="SWall3" type="Node3D" parent="Node3D" unique_id=743456134 node_paths=PackedStringArray("StaticBody", "CollisionShape", "Sprite")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.5, 0.5, 0)
 script = ExtResource("8_5jxlq")
-StaticBody = NodePath("@StaticBody3D@23379")
-CollisionShape = NodePath("@StaticBody3D@23379/@CollisionShape3D@23380")
-Sprite = NodePath("@Sprite3D@23381")
+StaticBody = NodePath("@StaticBody3D@24031")
+CollisionShape = NodePath("@StaticBody3D@24031/@CollisionShape3D@24032")
+Sprite = NodePath("@Sprite3D@24033")
 shaded = true
 shader = ExtResource("5_7mbro")
 metadata/_edit_group_ = true
 
-[node name="@StaticBody3D@23379" type="StaticBody3D" parent="Node3D/WWall2" unique_id=1235215641]
+[node name="@StaticBody3D@24031" type="StaticBody3D" parent="Node3D/SWall3" unique_id=1033324629]
 
-[node name="@CollisionShape3D@23380" type="CollisionShape3D" parent="Node3D/WWall2/@StaticBody3D@23379" unique_id=1889719034]
-shape = SubResource("BoxShape3D_elqqf")
+[node name="@CollisionShape3D@24032" type="CollisionShape3D" parent="Node3D/SWall3/@StaticBody3D@24031" unique_id=610516537]
+shape = SubResource("BoxShape3D_eokji")
 
-[node name="@Sprite3D@23381" type="Sprite3D" parent="Node3D/WWall2" unique_id=2012442797]
-material_override = SubResource("ShaderMaterial_eokji")
+[node name="@Sprite3D@24033" type="Sprite3D" parent="Node3D/SWall3" unique_id=41217567]
+material_override = SubResource("ShaderMaterial_8nvs4")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
@@ -1236,17 +1099,18 @@ texture_filter = 0
 texture = ExtResource("2_uacia")
 script = ExtResource("7_7yos8")
 roughness = 0.634
+normal = ExtResource("5_44saj")
 
-[node name="Ceiling15" type="Node3D" parent="Node3D" unique_id=544563292 node_paths=PackedStringArray("Sprite")]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 3.5, 1, 2.5)
+[node name="Ceiling10" type="Node3D" parent="Node3D" unique_id=1739072949 node_paths=PackedStringArray("Sprite")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 2.5, 1, 1.5)
 script = ExtResource("6_ff6ho")
-Sprite = NodePath("@Sprite3D@23383")
+Sprite = NodePath("@Sprite3D@24035")
 shaded = true
 shader = ExtResource("5_7mbro")
 metadata/_edit_group_ = true
 
-[node name="@Sprite3D@23383" type="Sprite3D" parent="Node3D/Ceiling15" unique_id=1780441883]
-material_override = SubResource("ShaderMaterial_8nvs4")
+[node name="@Sprite3D@24035" type="Sprite3D" parent="Node3D/Ceiling10" unique_id=1850751186]
+material_override = SubResource("ShaderMaterial_2ixbo")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
@@ -1254,41 +1118,17 @@ texture_filter = 0
 texture = ExtResource("4_ajshl")
 script = ExtResource("7_7yos8")
 roughness = 0.615
+normal = ExtResource("6_7mbro")
 
-[node name="WWall3" type="Node3D" parent="Node3D" unique_id=1294520354 node_paths=PackedStringArray("StaticBody", "CollisionShape", "Sprite")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 4, 0.5, 2.5)
-script = ExtResource("8_5jxlq")
-StaticBody = NodePath("@StaticBody3D@23385")
-CollisionShape = NodePath("@StaticBody3D@23385/@CollisionShape3D@23386")
-Sprite = NodePath("@Sprite3D@23387")
-shaded = true
-shader = ExtResource("5_7mbro")
-metadata/_edit_group_ = true
-
-[node name="@StaticBody3D@23385" type="StaticBody3D" parent="Node3D/WWall3" unique_id=1598854639]
-
-[node name="@CollisionShape3D@23386" type="CollisionShape3D" parent="Node3D/WWall3/@StaticBody3D@23385" unique_id=1274796130]
-shape = SubResource("BoxShape3D_80m0l")
-
-[node name="@Sprite3D@23387" type="Sprite3D" parent="Node3D/WWall3" unique_id=950371652]
-material_override = SubResource("ShaderMaterial_2ixbo")
-pixel_size = 0.013333334
-shaded = true
-double_sided = false
-texture_filter = 0
-texture = ExtResource("2_uacia")
-script = ExtResource("7_7yos8")
-roughness = 0.634
-
-[node name="Ceiling16" type="Node3D" parent="Node3D" unique_id=531642838 node_paths=PackedStringArray("Sprite")]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 3.5, 1, 3.5)
+[node name="Ceiling11" type="Node3D" parent="Node3D" unique_id=2033957072 node_paths=PackedStringArray("Sprite")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 2.5, 1, 2.5)
 script = ExtResource("6_ff6ho")
-Sprite = NodePath("@Sprite3D@23389")
+Sprite = NodePath("@Sprite3D@24037")
 shaded = true
 shader = ExtResource("5_7mbro")
 metadata/_edit_group_ = true
 
-[node name="@Sprite3D@23389" type="Sprite3D" parent="Node3D/Ceiling16" unique_id=1862795593]
+[node name="@Sprite3D@24037" type="Sprite3D" parent="Node3D/Ceiling11" unique_id=1944261374]
 material_override = SubResource("ShaderMaterial_uig8d")
 pixel_size = 0.013333334
 shaded = true
@@ -1297,49 +1137,44 @@ texture_filter = 0
 texture = ExtResource("4_ajshl")
 script = ExtResource("7_7yos8")
 roughness = 0.615
+normal = ExtResource("6_7mbro")
 
-[node name="NWall4" type="Node3D" parent="Node3D" unique_id=80898101 node_paths=PackedStringArray("StaticBody", "CollisionShape", "Sprite")]
-transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 3.5, 0.5, 4)
-script = ExtResource("8_5jxlq")
-StaticBody = NodePath("@StaticBody3D@23391")
-CollisionShape = NodePath("@StaticBody3D@23391/@CollisionShape3D@23392")
-Sprite = NodePath("@Sprite3D@23393")
+[node name="Ceiling12" type="Node3D" parent="Node3D" unique_id=1629605824 node_paths=PackedStringArray("Sprite")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 2.5, 1, 3.5)
+script = ExtResource("6_ff6ho")
+Sprite = NodePath("@Sprite3D@24039")
 shaded = true
 shader = ExtResource("5_7mbro")
 metadata/_edit_group_ = true
 
-[node name="@StaticBody3D@23391" type="StaticBody3D" parent="Node3D/NWall4" unique_id=612010761]
-
-[node name="@CollisionShape3D@23392" type="CollisionShape3D" parent="Node3D/NWall4/@StaticBody3D@23391" unique_id=1817262534]
-shape = SubResource("BoxShape3D_4amwq")
-
-[node name="@Sprite3D@23393" type="Sprite3D" parent="Node3D/NWall4" unique_id=398489439]
+[node name="@Sprite3D@24039" type="Sprite3D" parent="Node3D/Ceiling12" unique_id=2072559811]
 material_override = SubResource("ShaderMaterial_eixnv")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
 texture_filter = 0
-texture = ExtResource("2_uacia")
+texture = ExtResource("4_ajshl")
 script = ExtResource("7_7yos8")
-roughness = 0.634
+roughness = 0.615
+normal = ExtResource("6_7mbro")
 
-[node name="WWall4" type="Node3D" parent="Node3D" unique_id=996926746 node_paths=PackedStringArray("StaticBody", "CollisionShape", "Sprite")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 4, 0.5, 3.5)
+[node name="NWall3" type="Node3D" parent="Node3D" unique_id=636088358 node_paths=PackedStringArray("StaticBody", "CollisionShape", "Sprite")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 2.5, 0.5, 4)
 script = ExtResource("8_5jxlq")
-StaticBody = NodePath("@StaticBody3D@23395")
-CollisionShape = NodePath("@StaticBody3D@23395/@CollisionShape3D@23396")
-Sprite = NodePath("@Sprite3D@23397")
+StaticBody = NodePath("@StaticBody3D@24041")
+CollisionShape = NodePath("@StaticBody3D@24041/@CollisionShape3D@24042")
+Sprite = NodePath("@Sprite3D@24043")
 shaded = true
 shader = ExtResource("5_7mbro")
 metadata/_edit_group_ = true
 
-[node name="@StaticBody3D@23395" type="StaticBody3D" parent="Node3D/WWall4" unique_id=559303742]
+[node name="@StaticBody3D@24041" type="StaticBody3D" parent="Node3D/NWall3" unique_id=254393515]
 
-[node name="@CollisionShape3D@23396" type="CollisionShape3D" parent="Node3D/WWall4/@StaticBody3D@23395" unique_id=546544706]
-shape = SubResource("BoxShape3D_hpsc0")
+[node name="@CollisionShape3D@24042" type="CollisionShape3D" parent="Node3D/NWall3/@StaticBody3D@24041" unique_id=1290569903]
+shape = SubResource("BoxShape3D_68ewr")
 
-[node name="@Sprite3D@23397" type="Sprite3D" parent="Node3D/WWall4" unique_id=648529709]
-material_override = SubResource("ShaderMaterial_68ewr")
+[node name="@Sprite3D@24043" type="Sprite3D" parent="Node3D/NWall3" unique_id=1670562537]
+material_override = SubResource("ShaderMaterial_osnag")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
@@ -1347,6 +1182,239 @@ texture_filter = 0
 texture = ExtResource("2_uacia")
 script = ExtResource("7_7yos8")
 roughness = 0.634
+normal = ExtResource("5_44saj")
+
+[node name="Ceiling13" type="Node3D" parent="Node3D" unique_id=444042787 node_paths=PackedStringArray("Sprite")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 3.5, 1, 0.5)
+script = ExtResource("6_ff6ho")
+Sprite = NodePath("@Sprite3D@24045")
+shaded = true
+shader = ExtResource("5_7mbro")
+metadata/_edit_group_ = true
+
+[node name="@Sprite3D@24045" type="Sprite3D" parent="Node3D/Ceiling13" unique_id=1466820768]
+material_override = SubResource("ShaderMaterial_vqdru")
+pixel_size = 0.013333334
+shaded = true
+double_sided = false
+texture_filter = 0
+texture = ExtResource("4_ajshl")
+script = ExtResource("7_7yos8")
+roughness = 0.615
+normal = ExtResource("6_7mbro")
+
+[node name="SWall4" type="Node3D" parent="Node3D" unique_id=757642073 node_paths=PackedStringArray("StaticBody", "CollisionShape", "Sprite")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.5, 0.5, 0)
+script = ExtResource("8_5jxlq")
+StaticBody = NodePath("@StaticBody3D@24047")
+CollisionShape = NodePath("@StaticBody3D@24047/@CollisionShape3D@24048")
+Sprite = NodePath("@Sprite3D@24049")
+shaded = true
+shader = ExtResource("5_7mbro")
+metadata/_edit_group_ = true
+
+[node name="@StaticBody3D@24047" type="StaticBody3D" parent="Node3D/SWall4" unique_id=2145697839]
+
+[node name="@CollisionShape3D@24048" type="CollisionShape3D" parent="Node3D/SWall4/@StaticBody3D@24047" unique_id=1998848465]
+shape = SubResource("BoxShape3D_tnm51")
+
+[node name="@Sprite3D@24049" type="Sprite3D" parent="Node3D/SWall4" unique_id=196573975]
+material_override = SubResource("ShaderMaterial_tbman")
+pixel_size = 0.013333334
+shaded = true
+double_sided = false
+texture_filter = 0
+texture = ExtResource("2_uacia")
+script = ExtResource("7_7yos8")
+roughness = 0.634
+normal = ExtResource("5_44saj")
+
+[node name="WWall" type="Node3D" parent="Node3D" unique_id=2129859826 node_paths=PackedStringArray("StaticBody", "CollisionShape", "Sprite")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 4, 0.5, 0.5)
+script = ExtResource("8_5jxlq")
+StaticBody = NodePath("@StaticBody3D@24051")
+CollisionShape = NodePath("@StaticBody3D@24051/@CollisionShape3D@24052")
+Sprite = NodePath("@Sprite3D@24053")
+shaded = true
+shader = ExtResource("5_7mbro")
+metadata/_edit_group_ = true
+
+[node name="@StaticBody3D@24051" type="StaticBody3D" parent="Node3D/WWall" unique_id=1031181734]
+
+[node name="@CollisionShape3D@24052" type="CollisionShape3D" parent="Node3D/WWall/@StaticBody3D@24051" unique_id=982478686]
+shape = SubResource("BoxShape3D_gwri7")
+
+[node name="@Sprite3D@24053" type="Sprite3D" parent="Node3D/WWall" unique_id=1639130143]
+material_override = SubResource("ShaderMaterial_3t5ks")
+pixel_size = 0.013333334
+shaded = true
+double_sided = false
+texture_filter = 0
+texture = ExtResource("2_uacia")
+script = ExtResource("7_7yos8")
+roughness = 0.634
+normal = ExtResource("5_44saj")
+
+[node name="Ceiling14" type="Node3D" parent="Node3D" unique_id=87487907 node_paths=PackedStringArray("Sprite")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 3.5, 1, 1.5)
+script = ExtResource("6_ff6ho")
+Sprite = NodePath("@Sprite3D@24055")
+shaded = true
+shader = ExtResource("5_7mbro")
+metadata/_edit_group_ = true
+
+[node name="@Sprite3D@24055" type="Sprite3D" parent="Node3D/Ceiling14" unique_id=165961680]
+material_override = SubResource("ShaderMaterial_elqqf")
+pixel_size = 0.013333334
+shaded = true
+double_sided = false
+texture_filter = 0
+texture = ExtResource("4_ajshl")
+script = ExtResource("7_7yos8")
+roughness = 0.615
+normal = ExtResource("6_7mbro")
+
+[node name="WWall2" type="Node3D" parent="Node3D" unique_id=1068777829 node_paths=PackedStringArray("StaticBody", "CollisionShape", "Sprite")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 4, 0.5, 1.5)
+script = ExtResource("8_5jxlq")
+StaticBody = NodePath("@StaticBody3D@24057")
+CollisionShape = NodePath("@StaticBody3D@24057/@CollisionShape3D@24058")
+Sprite = NodePath("@Sprite3D@24059")
+shaded = true
+shader = ExtResource("5_7mbro")
+metadata/_edit_group_ = true
+
+[node name="@StaticBody3D@24057" type="StaticBody3D" parent="Node3D/WWall2" unique_id=1853026545]
+
+[node name="@CollisionShape3D@24058" type="CollisionShape3D" parent="Node3D/WWall2/@StaticBody3D@24057" unique_id=974614136]
+shape = SubResource("BoxShape3D_tdgre")
+
+[node name="@Sprite3D@24059" type="Sprite3D" parent="Node3D/WWall2" unique_id=265308358]
+material_override = SubResource("ShaderMaterial_c0b3m")
+pixel_size = 0.013333334
+shaded = true
+double_sided = false
+texture_filter = 0
+texture = ExtResource("2_uacia")
+script = ExtResource("7_7yos8")
+roughness = 0.634
+normal = ExtResource("5_44saj")
+
+[node name="Ceiling15" type="Node3D" parent="Node3D" unique_id=1075121740 node_paths=PackedStringArray("Sprite")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 3.5, 1, 2.5)
+script = ExtResource("6_ff6ho")
+Sprite = NodePath("@Sprite3D@24061")
+shaded = true
+shader = ExtResource("5_7mbro")
+metadata/_edit_group_ = true
+
+[node name="@Sprite3D@24061" type="Sprite3D" parent="Node3D/Ceiling15" unique_id=432248146]
+material_override = SubResource("ShaderMaterial_80m0l")
+pixel_size = 0.013333334
+shaded = true
+double_sided = false
+texture_filter = 0
+texture = ExtResource("4_ajshl")
+script = ExtResource("7_7yos8")
+roughness = 0.615
+normal = ExtResource("6_7mbro")
+
+[node name="WWall3" type="Node3D" parent="Node3D" unique_id=2073330351 node_paths=PackedStringArray("StaticBody", "CollisionShape", "Sprite")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 4, 0.5, 2.5)
+script = ExtResource("8_5jxlq")
+StaticBody = NodePath("@StaticBody3D@24063")
+CollisionShape = NodePath("@StaticBody3D@24063/@CollisionShape3D@24064")
+Sprite = NodePath("@Sprite3D@24065")
+shaded = true
+shader = ExtResource("5_7mbro")
+metadata/_edit_group_ = true
+
+[node name="@StaticBody3D@24063" type="StaticBody3D" parent="Node3D/WWall3" unique_id=1617994860]
+
+[node name="@CollisionShape3D@24064" type="CollisionShape3D" parent="Node3D/WWall3/@StaticBody3D@24063" unique_id=1853601882]
+shape = SubResource("BoxShape3D_qfy4l")
+
+[node name="@Sprite3D@24065" type="Sprite3D" parent="Node3D/WWall3" unique_id=1211603474]
+material_override = SubResource("ShaderMaterial_ho4wr")
+pixel_size = 0.013333334
+shaded = true
+double_sided = false
+texture_filter = 0
+texture = ExtResource("2_uacia")
+script = ExtResource("7_7yos8")
+roughness = 0.634
+normal = ExtResource("5_44saj")
+
+[node name="Ceiling16" type="Node3D" parent="Node3D" unique_id=1481436693 node_paths=PackedStringArray("Sprite")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 3.5, 1, 3.5)
+script = ExtResource("6_ff6ho")
+Sprite = NodePath("@Sprite3D@24067")
+shaded = true
+shader = ExtResource("5_7mbro")
+metadata/_edit_group_ = true
+
+[node name="@Sprite3D@24067" type="Sprite3D" parent="Node3D/Ceiling16" unique_id=1693409518]
+material_override = SubResource("ShaderMaterial_4amwq")
+pixel_size = 0.013333334
+shaded = true
+double_sided = false
+texture_filter = 0
+texture = ExtResource("4_ajshl")
+script = ExtResource("7_7yos8")
+roughness = 0.615
+normal = ExtResource("6_7mbro")
+
+[node name="NWall4" type="Node3D" parent="Node3D" unique_id=360406753 node_paths=PackedStringArray("StaticBody", "CollisionShape", "Sprite")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 3.5, 0.5, 4)
+script = ExtResource("8_5jxlq")
+StaticBody = NodePath("@StaticBody3D@24069")
+CollisionShape = NodePath("@StaticBody3D@24069/@CollisionShape3D@24070")
+Sprite = NodePath("@Sprite3D@24071")
+shaded = true
+shader = ExtResource("5_7mbro")
+metadata/_edit_group_ = true
+
+[node name="@StaticBody3D@24069" type="StaticBody3D" parent="Node3D/NWall4" unique_id=16504390]
+
+[node name="@CollisionShape3D@24070" type="CollisionShape3D" parent="Node3D/NWall4/@StaticBody3D@24069" unique_id=1229326736]
+shape = SubResource("BoxShape3D_3w526")
+
+[node name="@Sprite3D@24071" type="Sprite3D" parent="Node3D/NWall4" unique_id=2082856941]
+material_override = SubResource("ShaderMaterial_hpsc0")
+pixel_size = 0.013333334
+shaded = true
+double_sided = false
+texture_filter = 0
+texture = ExtResource("2_uacia")
+script = ExtResource("7_7yos8")
+roughness = 0.634
+normal = ExtResource("5_44saj")
+
+[node name="WWall4" type="Node3D" parent="Node3D" unique_id=815036932 node_paths=PackedStringArray("StaticBody", "CollisionShape", "Sprite")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 4, 0.5, 3.5)
+script = ExtResource("8_5jxlq")
+StaticBody = NodePath("@StaticBody3D@24073")
+CollisionShape = NodePath("@StaticBody3D@24073/@CollisionShape3D@24074")
+Sprite = NodePath("@Sprite3D@24075")
+shaded = true
+shader = ExtResource("5_7mbro")
+metadata/_edit_group_ = true
+
+[node name="@StaticBody3D@24073" type="StaticBody3D" parent="Node3D/WWall4" unique_id=341389282]
+
+[node name="@CollisionShape3D@24074" type="CollisionShape3D" parent="Node3D/WWall4/@StaticBody3D@24073" unique_id=1980418798]
+shape = SubResource("BoxShape3D_tgrws")
+
+[node name="@Sprite3D@24075" type="Sprite3D" parent="Node3D/WWall4" unique_id=1252411875]
+material_override = SubResource("ShaderMaterial_g2gmo")
+pixel_size = 0.013333334
+shaded = true
+double_sided = false
+texture_filter = 0
+texture = ExtResource("2_uacia")
+script = ExtResource("7_7yos8")
+roughness = 0.634
+normal = ExtResource("5_44saj")
 
 [node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=115927141]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.8413033, 0.5334431, 3.8018982)
