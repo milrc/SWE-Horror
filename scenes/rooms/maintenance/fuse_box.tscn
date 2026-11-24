@@ -3,12 +3,14 @@
 [ext_resource type="PackedScene" uid="uid://cwc4ssksw8oml" path="res://art/maintenance/fuse_box.gltf" id="1_hpe7e"]
 [ext_resource type="Shader" uid="uid://baq0widfnjh1j" path="res://art/shaders/materials/texel_space_double_sided.gdshader" id="2_163y4"]
 [ext_resource type="Texture2D" uid="uid://dxe2xl4slcq61" path="res://art/maintenance/fuse_box_text.png" id="3_8t833"]
+[ext_resource type="Texture2D" uid="uid://kaoju3fex4q2" path="res://art/maintenance/fuse_box_normal.png" id="3_ho7tt"]
 [ext_resource type="Script" uid="uid://cvr1uau0r2oaq" path="res://scripts/interactions/PlaceSpot.cs" id="4_8t833"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_no47k"]
 render_priority = 0
 shader = ExtResource("2_163y4")
 shader_parameter/texture_albedo = ExtResource("3_8t833")
+shader_parameter/normal_map = ExtResource("3_ho7tt")
 shader_parameter/roughness = 0.0
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_iws7x"]
