@@ -31,14 +31,15 @@ HandPoint = NodePath("../HandPoint")
 Reader = NodePath("../../InteractionHUD/Overlay/NoteUI")
 
 [node name="SpotLight3D" type="SpotLight3D" parent="PlayerCamera" unique_id=1288507657]
+light_energy = 1.845
 spot_attenuation = 2.0
-spot_angle = 6.0
+spot_angle = 9.0
 script = ExtResource("2_lvxji")
 
 [node name="SpotLight3D" type="SpotLight3D" parent="PlayerCamera/SpotLight3D" unique_id=1900496857]
-light_energy = 0.1
+light_energy = 0.605
 spot_attenuation = 2.0
-spot_angle = 15.0
+spot_angle = 19.6
 
 [node name="Mixer3D" type="Node3D" parent="." unique_id=1136128941]
 script = ExtResource("2_dovo2")
