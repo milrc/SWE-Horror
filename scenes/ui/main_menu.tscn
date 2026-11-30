@@ -41,7 +41,7 @@ shader_parameter/color_threshold = 0.1
 shader_parameter/color_boil = 0.005
 shader_parameter/preview_colors = false
 
-[node name="MainMenu" type="Control" unique_id=1038995619 node_paths=PackedStringArray("NewGameButton", "QuitButton")]
+[node name="MainMenu" type="Control" unique_id=1038995619 node_paths=PackedStringArray("NewGameButton", "SettingsButton", "QuitButton")]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -51,6 +51,7 @@ grow_vertical = 2
 script = ExtResource("1_menu")
 NewGameScene = ExtResource("2_gameplay")
 NewGameButton = NodePath("PanelContainer/Center/MenuPanel/NewGame")
+SettingsButton = NodePath("PanelContainer/Center/MenuPanel/Settings")
 QuitButton = NodePath("PanelContainer/Center/MenuPanel/Quit")
 
 [node name="AnimatedBackground" type="ColorRect" parent="." unique_id=1245028914]
@@ -102,7 +103,6 @@ text = "New Game"
 custom_minimum_size = Vector2(0, 44)
 layout_mode = 2
 focus_mode = 0
-disabled = true
 text = "Settings"
 
 [node name="Quit" type="Button" parent="PanelContainer/Center/MenuPanel" unique_id=976914529]
