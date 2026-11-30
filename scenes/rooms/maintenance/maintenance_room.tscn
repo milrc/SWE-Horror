@@ -20,6 +20,7 @@
 [ext_resource type="Script" uid="uid://bboax240i2s6m" path="res://scripts/environment/DarkRoom.cs" id="16_2gxgr"]
 [ext_resource type="PackedScene" uid="uid://d3oev8fcc2cbu" path="res://scenes/rooms/maintenance/dark_room_first.tscn" id="16_7ncvg"]
 [ext_resource type="PackedScene" uid="uid://0c5gkkjo7c57" path="res://scenes/rooms/maintenance/dark_room_changed.tscn" id="17_2gxgr"]
+[ext_resource type="PackedScene" uid="uid://b0yhxdeh4wgbt" path="res://scenes/player/player.tscn" id="21_b8gkj"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_7ncvg"]
 render_priority = 0
@@ -1151,3 +1152,6 @@ visible = false
 
 [node name="DarkRoomChanged" parent="darkroom" unique_id=1507947728 instance=ExtResource("17_2gxgr")]
 visible = false
+
+[node name="Player" parent="." unique_id=677720040 instance=ExtResource("21_b8gkj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 0, 0.5)
