@@ -93,7 +93,7 @@ public partial class PlayerInteractor : RayCast3D
 			return;
 
 		CheckMouse();
-		GD.Print(GetCollider());
+		// GD.Print(GetCollider());
 
 		if (GetCollider() is Door door)
 		{

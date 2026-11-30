@@ -4,12 +4,16 @@
 public partial class PlaceSpot : StaticBody3D
 {
     [Export] public MeshInstance3D HighlightMesh;
+    [Export] public KeyBox Box;
+    [Export] public string ImmediateKey;
 
     private CollectibleKey keyHere;
 
     public override void _Ready()
     {
         ShowHighlight(false);
+        
+        if(ImmediateKey != null) PutKey(GetNode<CollectibleKey>(ImmediateKey));
     }
 
     public bool IsEmpty()
@@ -31,6 +35,9 @@ public partial class PlaceSpot : StaticBody3D
         keyHere = key;
         key.PutDown(this);
         ShowHighlight(false);
+
+        Box?.CheckKeys();
+
         return true;
     }
 
