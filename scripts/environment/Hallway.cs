@@ -59,6 +59,7 @@ public partial class Hallway : Node3D
 
     private void allowExit()
     {
+        Mixer.Instance.Play(SoundLibrary.Effects.KEY_PICKUP);
         //Remove triggers and fake tunnel
         for (int i = 0; i < RemoveOnSolution.Count; i++) {
             RemoveOnSolution[i].QueueFree();

@@ -21,6 +21,7 @@
 [ext_resource type="Texture2D" uid="uid://0dj5il4lywg8" path="res://art/bedroom/lightbulb.png" id="13_rs6in"]
 [ext_resource type="Texture2D" uid="uid://cvyn5gjoo7cy5" path="res://art/bedroom/ruined_door.png" id="19_al4p7"]
 [ext_resource type="PackedScene" uid="uid://d08emnjwpfvhb" path="res://scenes/interactions/note.tscn" id="20_kwn8b"]
+[ext_resource type="Script" uid="uid://dp18mwjdnhak4" path="res://scripts/sound/Mixer3D.cs" id="22_dbd7t"]
 [ext_resource type="Texture2D" uid="uid://cvojdvsljmwt0" path="res://art/bedroom/bedroom_key.png" id="22_mpmen"]
 [ext_resource type="Texture2D" uid="uid://b2mabxam1ehbs" path="res://art/bedroom/board.png" id="23_u3m4q"]
 [ext_resource type="Script" uid="uid://3w38c24uotcm" path="res://scripts/interactions/CollectibleKey.cs" id="24_8fw82"]
@@ -1030,8 +1031,15 @@ texture = ExtResource("19_al4p7")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.275, 0, 0)
 shape = SubResource("BoxShape3D_door")
 
+[node name="mixer3d" type="Node3D" parent="DoorBody" unique_id=1030331014]
+script = ExtResource("22_dbd7t")
+
 [node name="note" parent="." unique_id=1492883850 instance=ExtResource("20_kwn8b")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.51234406, 2.5645428)
+Title = ""
+Text = "It's very lonely. 
+
+				They were meant to come and take care of you, but instead you had to find a way out on your own."
 
 [node name="outsidelight" type="SpotLight3D" parent="." unique_id=1009365752]
 transform = Transform3D(0.07640659, 0, -0.99707675, 0, 1, 0, 0.99707675, 0, 0.07640659, -1.33592, 0.48301744, 1.5693527)

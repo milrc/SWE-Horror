@@ -13,6 +13,7 @@ public partial class CollectibleKey : StaticBody3D
 
     public void PickUp(Node3D hand)
     {
+        Mixer.Instance.Play(SoundLibrary.Effects.OBJECT_PICKUP);
         if (oldSpot != null)
         {
             oldSpot.RemoveKey(this);
@@ -27,6 +28,7 @@ public partial class CollectibleKey : StaticBody3D
 
     public void PutDown(PlaceSpot spot)
     {
+        Mixer.Instance.Play(SoundLibrary.Effects.OBJECT_DROP);
         Reparent(spot);
         Position = placePosition;
         RotationDegrees = placeRotation;

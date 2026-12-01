@@ -7,6 +7,15 @@
 [ext_resource type="Texture2D" uid="uid://d20e576egnft8" path="res://art/bedroom/ruined_floor.png" id="5_wb0q5"]
 [ext_resource type="Texture2D" uid="uid://cpa43f7hsu2nm" path="res://art/shaders/resources/value_to_thickness_curve.tres" id="5_x2yvf"]
 [ext_resource type="Texture2D" uid="uid://dgrixqh8t01ic" path="res://art/bedroom/ruined_wall.png" id="7_q85j6"]
+[ext_resource type="Script" uid="uid://c223calhadunj" path="res://scripts/ui/Logo.cs" id="8_ayp64"]
+[ext_resource type="Texture2D" uid="uid://cwfkicwt7eok2" path="res://art/ui/Logo/F.png" id="9_y2j7i"]
+[ext_resource type="Texture2D" uid="uid://c8gvxdgc0a7fx" path="res://art/ui/Logo/U1.png" id="10_y1h5l"]
+[ext_resource type="Texture2D" uid="uid://dthclab2vcj3n" path="res://art/ui/Logo/N.png" id="11_pw24t"]
+[ext_resource type="Texture2D" uid="uid://b54jya1sdraph" path="res://art/ui/Logo/H.png" id="12_5dct7"]
+[ext_resource type="Texture2D" uid="uid://dx6725lyjikrr" path="res://art/ui/Logo/O.png" id="13_qilvv"]
+[ext_resource type="Texture2D" uid="uid://cfilger3jb4cg" path="res://art/ui/Logo/U2.png" id="14_jbte4"]
+[ext_resource type="Texture2D" uid="uid://ltc3lb5e73ve" path="res://art/ui/Logo/S.png" id="15_e0hcc"]
+[ext_resource type="Texture2D" uid="uid://btyqesh6d2roj" path="res://art/ui/Logo/E.png" id="16_qch7b"]
 
 [sub_resource type="FastNoiseLite" id="FastNoiseLite_lvxji"]
 frequency = 0.0025
@@ -115,6 +124,7 @@ focus_previous = NodePath("../NewGame")
 text = "Quit"
 
 [node name="Title" type="RichTextLabel" parent="." unique_id=692056540]
+visible = false
 layout_mode = 1
 anchors_preset = 10
 anchor_right = 1.0
@@ -123,5 +133,68 @@ offset_bottom = 103.0
 grow_horizontal = 2
 theme_override_font_sizes/normal_font_size = 45
 bbcode_enabled = true
-text = "[center][outline_size=15][outline_color=BLACK][wave amp=100.0 freq=1 connected=0]FUNHOUSE"
+text = "[center][outline_size=15][outline_color=BLACK][wave amp=100.0 freq=1 connected=0]FUNHOUSE "
 fit_content = true
+
+[node name="logo" type="HBoxContainer" parent="." unique_id=888133562]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -134.0
+offset_top = 50.0
+offset_right = 134.0
+offset_bottom = 100.0
+grow_horizontal = 2
+script = ExtResource("8_ayp64")
+amplitude = 13.5
+frequency = 1.195
+displace = 4.91
+
+[node name="F" type="TextureRect" parent="logo" unique_id=1040012523]
+layout_mode = 2
+offset_transform_enabled = true
+offset_transform_scale = Vector2(1.435, 1.435)
+texture = ExtResource("9_y2j7i")
+
+[node name="U1" type="TextureRect" parent="logo" unique_id=948299849]
+layout_mode = 2
+offset_transform_enabled = true
+offset_transform_scale = Vector2(1.435, 1.435)
+texture = ExtResource("10_y1h5l")
+
+[node name="N" type="TextureRect" parent="logo" unique_id=230847806]
+layout_mode = 2
+offset_transform_enabled = true
+offset_transform_scale = Vector2(1.435, 1.435)
+texture = ExtResource("11_pw24t")
+
+[node name="H" type="TextureRect" parent="logo" unique_id=502439172]
+layout_mode = 2
+offset_transform_enabled = true
+offset_transform_scale = Vector2(1.435, 1.435)
+texture = ExtResource("12_5dct7")
+
+[node name="O" type="TextureRect" parent="logo" unique_id=730906002]
+layout_mode = 2
+offset_transform_enabled = true
+offset_transform_scale = Vector2(1.435, 1.435)
+texture = ExtResource("13_qilvv")
+
+[node name="U2" type="TextureRect" parent="logo" unique_id=1966213478]
+layout_mode = 2
+offset_transform_enabled = true
+offset_transform_scale = Vector2(1.435, 1.435)
+texture = ExtResource("14_jbte4")
+
+[node name="S" type="TextureRect" parent="logo" unique_id=94636835]
+layout_mode = 2
+offset_transform_enabled = true
+offset_transform_scale = Vector2(1.435, 1.435)
+texture = ExtResource("15_e0hcc")
+
+[node name="E" type="TextureRect" parent="logo" unique_id=2096517275]
+layout_mode = 2
+offset_transform_enabled = true
+offset_transform_scale = Vector2(1.435, 1.435)
+texture = ExtResource("16_qch7b")

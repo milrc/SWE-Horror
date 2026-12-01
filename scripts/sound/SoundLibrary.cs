@@ -15,6 +15,44 @@ public static class SoundLibrary
         "res://sound/sfx/footsteps/step_3.wav",
         "res://sound/sfx/footsteps/step_4.wav"
         ]);
+        public static readonly Sound UNLOCK_DOOR = new([
+            "res://sound/sfx/door/door_unlock_0.wav",
+            "res://sound/sfx/door/door_unlock_1.wav"
+        ]);
+        public static readonly Sound OPEN_DOOR = new([
+            "res://sound/sfx/door/opening_door_0.wav",
+            "res://sound/sfx/door/opening_door_1.wav"
+        ]);
+        public static readonly Sound LIGHTS = new([
+            "res://sound/sfx/lights/light_flicker_0.wav",
+            "res://sound/sfx/lights/light_flicker_1.wav",
+            "res://sound/sfx/lights/light_flicker_2.wav",
+            "res://sound/sfx/lights/light_flicker_3.wav"
+        ]);
+        public static readonly Sound KEY_PICKUP = new([
+            "res://sound/sfx/key/key_pickup_0.wav",
+            "res://sound/sfx/key/key_pickup_1.wav",
+            "res://sound/sfx/key/key_pickup_2.wav",
+            "res://sound/sfx/key/key_pickup_3.wav"
+        ]);
+        public static readonly Sound OBJECT_PICKUP = new([
+            "res://sound/sfx/object/object_pickup_0.wav",
+            "res://sound/sfx/object/object_pickup_1.wav",
+            "res://sound/sfx/object/object_pickup_2.wav",
+            "res://sound/sfx/object/object_pickup_3.wav",
+            "res://sound/sfx/object/object_pickup_4.wav",
+            "res://sound/sfx/object/object_pickup_5.wav"
+        ]);
+        public static readonly Sound OBJECT_DROP = new([
+            "res://sound/sfx/object/object_drop_0.wav",
+            "res://sound/sfx/object/object_drop_1.wav",
+            "res://sound/sfx/object/object_drop_2.wav",
+            "res://sound/sfx/object/object_drop_3.wav",
+            "res://sound/sfx/object/object_drop_4.wav",
+            "res://sound/sfx/object/object_drop_5.wav",
+            "res://sound/sfx/object/object_drop_6.wav"
+        ]);
+        public static readonly Sound LIGHT_HISS = new("res://sound/sfx/lights/light_flicker_hiss_0.wav");
     }
     public static class Ambience
     {

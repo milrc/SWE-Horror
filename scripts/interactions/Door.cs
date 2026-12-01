@@ -13,9 +13,12 @@ public partial class Door : StaticBody3D
 	public bool IsOpen => isOpen;
 	private bool isMoving = false;
 
+	private Mixer3D mixer;
+
 	public override void _Ready()
 	{
 		CollisionLayer = 1;
+		mixer = GetNode<Mixer3D>("mixer3d");
 	}
 
 	public void ToggleDoor()
@@ -41,7 +44,10 @@ public partial class Door : StaticBody3D
 
 	public bool useKey(CollectibleKey key)
 	{
-		if (key == requiredKey) return true;
+		if (key == requiredKey){
+			mixer.Play(SoundLibrary.Effects.UNLOCK_DOOR);
+			return true;
+		}
 		return false;
 	}
 }

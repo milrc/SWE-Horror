@@ -17,276 +17,254 @@
 [ext_resource type="Texture2D" uid="uid://bwbhb6snqhg2v" path="res://art/maintenance/facility_door_normal.png" id="12_lcoht"]
 [ext_resource type="PackedScene" uid="uid://bwjft6c1lbyfr" path="res://scenes/rooms/maintenance/fuse_box.tscn" id="13_kropw"]
 [ext_resource type="PackedScene" uid="uid://d08emnjwpfvhb" path="res://scenes/interactions/note.tscn" id="14_vdtvl"]
+[ext_resource type="Script" uid="uid://dp18mwjdnhak4" path="res://scripts/sound/Mixer3D.cs" id="16_1dmg8"]
 [ext_resource type="Script" uid="uid://bboax240i2s6m" path="res://scripts/environment/DarkRoom.cs" id="16_2gxgr"]
 [ext_resource type="PackedScene" uid="uid://d3oev8fcc2cbu" path="res://scenes/rooms/maintenance/dark_room_first.tscn" id="16_7ncvg"]
 [ext_resource type="PackedScene" uid="uid://0c5gkkjo7c57" path="res://scenes/rooms/maintenance/dark_room_changed.tscn" id="17_2gxgr"]
-[ext_resource type="PackedScene" uid="uid://b0yhxdeh4wgbt" path="res://scenes/player/player.tscn" id="21_b8gkj"]
-
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_7ncvg"]
-render_priority = 0
-shader = ExtResource("5_wh61w")
-shader_parameter/texture_albedo = ExtResource("3_7ncvg")
-shader_parameter/roughness = 0.752
-
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_2gxgr"]
-render_priority = 0
-shader = ExtResource("5_wh61w")
-shader_parameter/texture_albedo = ExtResource("3_7ncvg")
-shader_parameter/roughness = 0.752
-
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_wh61w"]
-render_priority = 0
-shader = ExtResource("5_wh61w")
-shader_parameter/texture_albedo = ExtResource("3_7ncvg")
-shader_parameter/roughness = 0.752
-
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_lcoht"]
-render_priority = 0
-shader = ExtResource("5_wh61w")
-shader_parameter/texture_albedo = ExtResource("3_7ncvg")
-shader_parameter/roughness = 0.6730000319675
-
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_b8gkj"]
-render_priority = 0
-shader = ExtResource("5_wh61w")
-shader_parameter/texture_albedo = ExtResource("3_7ncvg")
-shader_parameter/roughness = 0.752
-
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_1dmg8"]
-render_priority = 0
-shader = ExtResource("5_wh61w")
-shader_parameter/texture_albedo = ExtResource("3_7ncvg")
-shader_parameter/roughness = 0.752
+[ext_resource type="Texture2D" uid="uid://0dj5il4lywg8" path="res://art/bedroom/lightbulb.png" id="21_b8gkj"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_68s8k"]
 render_priority = 0
 shader = ExtResource("5_wh61w")
 shader_parameter/texture_albedo = ExtResource("3_7ncvg")
-shader_parameter/roughness = 0.752
+shader_parameter/roughness = 0.0
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_go3ts"]
 render_priority = 0
 shader = ExtResource("5_wh61w")
 shader_parameter/texture_albedo = ExtResource("3_7ncvg")
-shader_parameter/roughness = 0.752
+shader_parameter/roughness = 0.0
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_wg74x"]
 render_priority = 0
 shader = ExtResource("5_wh61w")
 shader_parameter/texture_albedo = ExtResource("3_7ncvg")
-shader_parameter/roughness = 0.752
+shader_parameter/roughness = 0.0
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_l36sr"]
 render_priority = 0
 shader = ExtResource("5_wh61w")
 shader_parameter/texture_albedo = ExtResource("3_7ncvg")
-shader_parameter/roughness = 0.752
+shader_parameter/roughness = 0.0
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_kropw"]
 render_priority = 0
 shader = ExtResource("5_wh61w")
 shader_parameter/texture_albedo = ExtResource("3_7ncvg")
-shader_parameter/roughness = 0.752
+shader_parameter/roughness = 0.0
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_vdtvl"]
 render_priority = 0
 shader = ExtResource("5_wh61w")
 shader_parameter/texture_albedo = ExtResource("3_7ncvg")
-shader_parameter/roughness = 0.752
+shader_parameter/roughness = 0.0
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_vam6x"]
 render_priority = 0
 shader = ExtResource("5_wh61w")
-shader_parameter/texture_albedo = ExtResource("4_2gxgr")
-shader_parameter/normal_map = ExtResource("8_wh61w")
-shader_parameter/roughness = 0.615
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_5ury3"]
-size = Vector3(1, 1, 0.05)
+shader_parameter/texture_albedo = ExtResource("3_7ncvg")
+shader_parameter/roughness = 0.0
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_dycd8"]
 render_priority = 0
 shader = ExtResource("5_wh61w")
-shader_parameter/texture_albedo = ExtResource("2_ksdws")
-shader_parameter/normal_map = ExtResource("9_2gxgr")
-shader_parameter/roughness = 0.634
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_kyct2"]
-size = Vector3(1, 1, 0.05)
+shader_parameter/texture_albedo = ExtResource("3_7ncvg")
+shader_parameter/roughness = 0.0
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_2idbh"]
 render_priority = 0
 shader = ExtResource("5_wh61w")
-shader_parameter/texture_albedo = ExtResource("2_ksdws")
-shader_parameter/normal_map = ExtResource("9_2gxgr")
-shader_parameter/roughness = 0.634
+shader_parameter/texture_albedo = ExtResource("3_7ncvg")
+shader_parameter/roughness = 0.0
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_j3rxc"]
 render_priority = 0
 shader = ExtResource("5_wh61w")
-shader_parameter/texture_albedo = ExtResource("4_2gxgr")
-shader_parameter/normal_map = ExtResource("8_wh61w")
-shader_parameter/roughness = 0.615
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_kjsvr"]
-size = Vector3(1, 1, 0.05)
+shader_parameter/texture_albedo = ExtResource("3_7ncvg")
+shader_parameter/roughness = 0.0
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_x1eov"]
 render_priority = 0
 shader = ExtResource("5_wh61w")
-shader_parameter/texture_albedo = ExtResource("2_ksdws")
-shader_parameter/normal_map = ExtResource("9_2gxgr")
-shader_parameter/roughness = 0.634
+shader_parameter/texture_albedo = ExtResource("3_7ncvg")
+shader_parameter/roughness = 0.0
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_wxbb1"]
 render_priority = 0
 shader = ExtResource("5_wh61w")
-shader_parameter/texture_albedo = ExtResource("4_2gxgr")
-shader_parameter/normal_map = ExtResource("8_wh61w")
-shader_parameter/roughness = 0.615
+shader_parameter/texture_albedo = ExtResource("3_7ncvg")
+shader_parameter/roughness = 0.0
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_uyxan"]
 render_priority = 0
 shader = ExtResource("5_wh61w")
 shader_parameter/texture_albedo = ExtResource("4_2gxgr")
-shader_parameter/normal_map = ExtResource("8_wh61w")
-shader_parameter/roughness = 0.615
+shader_parameter/roughness = 0.0
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_qx5vj"]
+[sub_resource type="BoxShape3D" id="BoxShape3D_5ury3"]
 size = Vector3(1, 1, 0.05)
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_hywnp"]
 render_priority = 0
 shader = ExtResource("5_wh61w")
 shader_parameter/texture_albedo = ExtResource("2_ksdws")
-shader_parameter/normal_map = ExtResource("9_2gxgr")
-shader_parameter/roughness = 0.634
+shader_parameter/roughness = 0.0
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_rhsmj"]
+[sub_resource type="BoxShape3D" id="BoxShape3D_kyct2"]
 size = Vector3(1, 1, 0.05)
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_s5frf"]
 render_priority = 0
 shader = ExtResource("5_wh61w")
 shader_parameter/texture_albedo = ExtResource("2_ksdws")
-shader_parameter/normal_map = ExtResource("9_2gxgr")
-shader_parameter/roughness = 0.634
+shader_parameter/roughness = 0.0
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_yogat"]
 render_priority = 0
 shader = ExtResource("5_wh61w")
 shader_parameter/texture_albedo = ExtResource("4_2gxgr")
-shader_parameter/normal_map = ExtResource("8_wh61w")
-shader_parameter/roughness = 0.615
+shader_parameter/roughness = 0.0
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_kjsvr"]
+size = Vector3(1, 1, 0.05)
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_nhj4e"]
 render_priority = 0
 shader = ExtResource("5_wh61w")
-shader_parameter/texture_albedo = ExtResource("4_2gxgr")
-shader_parameter/normal_map = ExtResource("8_wh61w")
-shader_parameter/roughness = 0.615
+shader_parameter/texture_albedo = ExtResource("2_ksdws")
+shader_parameter/roughness = 0.0
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_gby48"]
 render_priority = 0
 shader = ExtResource("5_wh61w")
 shader_parameter/texture_albedo = ExtResource("4_2gxgr")
-shader_parameter/normal_map = ExtResource("8_wh61w")
-shader_parameter/roughness = 0.615
+shader_parameter/roughness = 0.0
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_ji5wm"]
 render_priority = 0
 shader = ExtResource("5_wh61w")
 shader_parameter/texture_albedo = ExtResource("4_2gxgr")
-shader_parameter/normal_map = ExtResource("8_wh61w")
-shader_parameter/roughness = 0.615
+shader_parameter/roughness = 0.0
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_smftw"]
+[sub_resource type="BoxShape3D" id="BoxShape3D_qx5vj"]
 size = Vector3(1, 1, 0.05)
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_44kdk"]
 render_priority = 0
 shader = ExtResource("5_wh61w")
 shader_parameter/texture_albedo = ExtResource("2_ksdws")
-shader_parameter/normal_map = ExtResource("9_2gxgr")
-shader_parameter/roughness = 0.634
+shader_parameter/roughness = 0.0
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_rhsmj"]
+size = Vector3(1, 1, 0.05)
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_5ury3"]
 render_priority = 0
 shader = ExtResource("5_wh61w")
-shader_parameter/texture_albedo = ExtResource("4_2gxgr")
-shader_parameter/normal_map = ExtResource("8_wh61w")
-shader_parameter/roughness = 0.615
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_203v2"]
-size = Vector3(1, 1, 0.05)
+shader_parameter/texture_albedo = ExtResource("2_ksdws")
+shader_parameter/roughness = 0.0
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_bu8to"]
 render_priority = 0
 shader = ExtResource("5_wh61w")
-shader_parameter/texture_albedo = ExtResource("2_ksdws")
-shader_parameter/normal_map = ExtResource("9_2gxgr")
-shader_parameter/roughness = 0.634
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_evg1g"]
-size = Vector3(1, 1, 0.05)
+shader_parameter/texture_albedo = ExtResource("4_2gxgr")
+shader_parameter/roughness = 0.0
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_kyct2"]
 render_priority = 0
 shader = ExtResource("5_wh61w")
-shader_parameter/texture_albedo = ExtResource("2_ksdws")
-shader_parameter/normal_map = ExtResource("9_2gxgr")
-shader_parameter/roughness = 0.634
+shader_parameter/texture_albedo = ExtResource("4_2gxgr")
+shader_parameter/roughness = 0.0
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_k4nxa"]
 render_priority = 0
 shader = ExtResource("5_wh61w")
 shader_parameter/texture_albedo = ExtResource("4_2gxgr")
-shader_parameter/normal_map = ExtResource("8_wh61w")
-shader_parameter/roughness = 0.615
+shader_parameter/roughness = 0.0
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_ml644"]
 render_priority = 0
 shader = ExtResource("5_wh61w")
 shader_parameter/texture_albedo = ExtResource("4_2gxgr")
-shader_parameter/normal_map = ExtResource("8_wh61w")
-shader_parameter/roughness = 0.615
+shader_parameter/roughness = 0.0
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_dq1kc"]
+[sub_resource type="BoxShape3D" id="BoxShape3D_smftw"]
 size = Vector3(1, 1, 0.05)
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_kjsvr"]
 render_priority = 0
 shader = ExtResource("5_wh61w")
 shader_parameter/texture_albedo = ExtResource("2_ksdws")
-shader_parameter/normal_map = ExtResource("9_2gxgr")
-shader_parameter/roughness = 0.634
+shader_parameter/roughness = 0.0
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_sno2d"]
 render_priority = 0
 shader = ExtResource("5_wh61w")
 shader_parameter/texture_albedo = ExtResource("4_2gxgr")
-shader_parameter/normal_map = ExtResource("8_wh61w")
-shader_parameter/roughness = 0.615
+shader_parameter/roughness = 0.0
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_wdftr"]
+[sub_resource type="BoxShape3D" id="BoxShape3D_203v2"]
 size = Vector3(1, 1, 0.05)
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_75v1t"]
 render_priority = 0
 shader = ExtResource("5_wh61w")
 shader_parameter/texture_albedo = ExtResource("2_ksdws")
-shader_parameter/normal_map = ExtResource("9_2gxgr")
-shader_parameter/roughness = 0.634
+shader_parameter/roughness = 0.0
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_1ry7v"]
+[sub_resource type="BoxShape3D" id="BoxShape3D_evg1g"]
 size = Vector3(1, 1, 0.05)
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_h47gy"]
 render_priority = 0
 shader = ExtResource("5_wh61w")
 shader_parameter/texture_albedo = ExtResource("2_ksdws")
-shader_parameter/normal_map = ExtResource("9_2gxgr")
-shader_parameter/roughness = 0.634
+shader_parameter/roughness = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_d8m3b"]
+render_priority = 0
+shader = ExtResource("5_wh61w")
+shader_parameter/texture_albedo = ExtResource("4_2gxgr")
+shader_parameter/roughness = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_rhsmj"]
+render_priority = 0
+shader = ExtResource("5_wh61w")
+shader_parameter/texture_albedo = ExtResource("4_2gxgr")
+shader_parameter/roughness = 0.0
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_dq1kc"]
+size = Vector3(1, 1, 0.05)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_lkq2c"]
+render_priority = 0
+shader = ExtResource("5_wh61w")
+shader_parameter/texture_albedo = ExtResource("2_ksdws")
+shader_parameter/roughness = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_yasr2"]
+render_priority = 0
+shader = ExtResource("5_wh61w")
+shader_parameter/texture_albedo = ExtResource("4_2gxgr")
+shader_parameter/roughness = 0.0
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_wdftr"]
+size = Vector3(1, 1, 0.05)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_htpth"]
+render_priority = 0
+shader = ExtResource("5_wh61w")
+shader_parameter/texture_albedo = ExtResource("2_ksdws")
+shader_parameter/roughness = 0.0
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1ry7v"]
+size = Vector3(1, 1, 0.05)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_iaa4b"]
+render_priority = 0
+shader = ExtResource("5_wh61w")
+shader_parameter/texture_albedo = ExtResource("2_ksdws")
+shader_parameter/roughness = 0.0
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_yss2x"]
 render_priority = 0
@@ -316,15 +294,11 @@ shader_parameter/roughness = 0.7
 [sub_resource type="BoxShape3D" id="BoxShape3D_nvt6a"]
 size = Vector3(0.56, 0.8, 0.05)
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ji7gq"]
-albedo_color = Color(0.68, 0.06, 0.035, 1)
-emission_enabled = true
-emission = Color(0.75, 0.07, 0.04, 1)
-emission_energy_multiplier = 0.5
-
-[sub_resource type="BoxMesh" id="BoxMesh_ds4ga"]
-material = SubResource("StandardMaterial3D_ji7gq")
-size = Vector3(0.12, 0.08, 0.04)
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_qx5vj"]
+render_priority = 0
+shader = ExtResource("9_68s8k")
+shader_parameter/texture_albedo = ExtResource("21_b8gkj")
+shader_parameter/roughness = 0.12800000608
 
 [node name="MaintenanceRoom" type="Node3D" unique_id=1987690450]
 
@@ -350,7 +324,7 @@ shader = ExtResource("5_wh61w")
 metadata/_edit_group_ = true
 
 [node name="Sprite" type="Sprite3D" parent="room-builder/Floor" unique_id=1009660924]
-material_override = SubResource("ShaderMaterial_7ncvg")
+material_override = SubResource("ShaderMaterial_68s8k")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
@@ -368,7 +342,7 @@ shader = ExtResource("5_wh61w")
 metadata/_edit_group_ = true
 
 [node name="Sprite" type="Sprite3D" parent="room-builder/Floor2" unique_id=1752812716]
-material_override = SubResource("ShaderMaterial_2gxgr")
+material_override = SubResource("ShaderMaterial_go3ts")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
@@ -386,7 +360,7 @@ shader = ExtResource("5_wh61w")
 metadata/_edit_group_ = true
 
 [node name="Sprite" type="Sprite3D" parent="room-builder/Floor3" unique_id=1999131930]
-material_override = SubResource("ShaderMaterial_wh61w")
+material_override = SubResource("ShaderMaterial_wg74x")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
@@ -404,7 +378,7 @@ shader = ExtResource("5_wh61w")
 metadata/_edit_group_ = true
 
 [node name="Sprite" type="Sprite3D" parent="room-builder/Floor4" unique_id=634642072]
-material_override = SubResource("ShaderMaterial_lcoht")
+material_override = SubResource("ShaderMaterial_l36sr")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
@@ -422,7 +396,7 @@ shader = ExtResource("5_wh61w")
 metadata/_edit_group_ = true
 
 [node name="Sprite" type="Sprite3D" parent="room-builder/Floor5" unique_id=1081062793]
-material_override = SubResource("ShaderMaterial_b8gkj")
+material_override = SubResource("ShaderMaterial_kropw")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
@@ -440,7 +414,7 @@ shader = ExtResource("5_wh61w")
 metadata/_edit_group_ = true
 
 [node name="Sprite" type="Sprite3D" parent="room-builder/Floor6" unique_id=2061803794]
-material_override = SubResource("ShaderMaterial_1dmg8")
+material_override = SubResource("ShaderMaterial_vdtvl")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
@@ -458,7 +432,7 @@ shader = ExtResource("5_wh61w")
 metadata/_edit_group_ = true
 
 [node name="Sprite" type="Sprite3D" parent="room-builder/Floor7" unique_id=1411727085]
-material_override = SubResource("ShaderMaterial_68s8k")
+material_override = SubResource("ShaderMaterial_vam6x")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
@@ -476,7 +450,7 @@ shader = ExtResource("5_wh61w")
 metadata/_edit_group_ = true
 
 [node name="Sprite" type="Sprite3D" parent="room-builder/Floor8" unique_id=1207373121]
-material_override = SubResource("ShaderMaterial_go3ts")
+material_override = SubResource("ShaderMaterial_dycd8")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
@@ -494,7 +468,7 @@ shader = ExtResource("5_wh61w")
 metadata/_edit_group_ = true
 
 [node name="Sprite" type="Sprite3D" parent="room-builder/Floor9" unique_id=764059111]
-material_override = SubResource("ShaderMaterial_wg74x")
+material_override = SubResource("ShaderMaterial_2idbh")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
@@ -512,7 +486,7 @@ shader = ExtResource("5_wh61w")
 metadata/_edit_group_ = true
 
 [node name="Sprite" type="Sprite3D" parent="room-builder/Floor10" unique_id=1783418467]
-material_override = SubResource("ShaderMaterial_l36sr")
+material_override = SubResource("ShaderMaterial_j3rxc")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
@@ -530,7 +504,7 @@ shader = ExtResource("5_wh61w")
 metadata/_edit_group_ = true
 
 [node name="Sprite" type="Sprite3D" parent="room-builder/Floor11" unique_id=1220492770]
-material_override = SubResource("ShaderMaterial_kropw")
+material_override = SubResource("ShaderMaterial_x1eov")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
@@ -548,7 +522,7 @@ shader = ExtResource("5_wh61w")
 metadata/_edit_group_ = true
 
 [node name="Sprite" type="Sprite3D" parent="room-builder/Floor12" unique_id=1560600632]
-material_override = SubResource("ShaderMaterial_vdtvl")
+material_override = SubResource("ShaderMaterial_wxbb1")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
@@ -566,7 +540,7 @@ shader = ExtResource("5_wh61w")
 metadata/_edit_group_ = true
 
 [node name="Sprite" type="Sprite3D" parent="room-builder/Ceiling" unique_id=1615593488]
-material_override = SubResource("ShaderMaterial_vam6x")
+material_override = SubResource("ShaderMaterial_uyxan")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
@@ -592,7 +566,7 @@ metadata/_edit_group_ = true
 shape = SubResource("BoxShape3D_5ury3")
 
 [node name="Sprite" type="Sprite3D" parent="room-builder/SWall" unique_id=1938907702]
-material_override = SubResource("ShaderMaterial_dycd8")
+material_override = SubResource("ShaderMaterial_hywnp")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
@@ -618,7 +592,7 @@ metadata/_edit_group_ = true
 shape = SubResource("BoxShape3D_kyct2")
 
 [node name="Sprite" type="Sprite3D" parent="room-builder/EWall" unique_id=1621279989]
-material_override = SubResource("ShaderMaterial_2idbh")
+material_override = SubResource("ShaderMaterial_s5frf")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
@@ -637,7 +611,7 @@ shader = ExtResource("5_wh61w")
 metadata/_edit_group_ = true
 
 [node name="Sprite" type="Sprite3D" parent="room-builder/Ceiling2" unique_id=1673032187]
-material_override = SubResource("ShaderMaterial_j3rxc")
+material_override = SubResource("ShaderMaterial_yogat")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
@@ -663,7 +637,7 @@ metadata/_edit_group_ = true
 shape = SubResource("BoxShape3D_kjsvr")
 
 [node name="Sprite" type="Sprite3D" parent="room-builder/EWall2" unique_id=515085849]
-material_override = SubResource("ShaderMaterial_x1eov")
+material_override = SubResource("ShaderMaterial_nhj4e")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
@@ -682,7 +656,7 @@ shader = ExtResource("5_wh61w")
 metadata/_edit_group_ = true
 
 [node name="Sprite" type="Sprite3D" parent="room-builder/Ceiling3" unique_id=1257647065]
-material_override = SubResource("ShaderMaterial_wxbb1")
+material_override = SubResource("ShaderMaterial_gby48")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
@@ -701,7 +675,7 @@ shader = ExtResource("5_wh61w")
 metadata/_edit_group_ = true
 
 [node name="Sprite" type="Sprite3D" parent="room-builder/Ceiling4" unique_id=1557147223]
-material_override = SubResource("ShaderMaterial_uyxan")
+material_override = SubResource("ShaderMaterial_ji5wm")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
@@ -727,7 +701,7 @@ metadata/_edit_group_ = true
 shape = SubResource("BoxShape3D_qx5vj")
 
 [node name="Sprite" type="Sprite3D" parent="room-builder/NWall" unique_id=1306139463]
-material_override = SubResource("ShaderMaterial_hywnp")
+material_override = SubResource("ShaderMaterial_44kdk")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
@@ -753,7 +727,7 @@ metadata/_edit_group_ = true
 shape = SubResource("BoxShape3D_rhsmj")
 
 [node name="Sprite" type="Sprite3D" parent="room-builder/EWall4" unique_id=1189027481]
-material_override = SubResource("ShaderMaterial_s5frf")
+material_override = SubResource("ShaderMaterial_5ury3")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
@@ -772,7 +746,7 @@ shader = ExtResource("5_wh61w")
 metadata/_edit_group_ = true
 
 [node name="Sprite" type="Sprite3D" parent="room-builder/Ceiling5" unique_id=1207957538]
-material_override = SubResource("ShaderMaterial_yogat")
+material_override = SubResource("ShaderMaterial_bu8to")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
@@ -791,7 +765,7 @@ shader = ExtResource("5_wh61w")
 metadata/_edit_group_ = true
 
 [node name="Sprite" type="Sprite3D" parent="room-builder/Ceiling6" unique_id=835473807]
-material_override = SubResource("ShaderMaterial_nhj4e")
+material_override = SubResource("ShaderMaterial_kyct2")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
@@ -810,7 +784,7 @@ shader = ExtResource("5_wh61w")
 metadata/_edit_group_ = true
 
 [node name="Sprite" type="Sprite3D" parent="room-builder/Ceiling7" unique_id=2099626504]
-material_override = SubResource("ShaderMaterial_gby48")
+material_override = SubResource("ShaderMaterial_k4nxa")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
@@ -829,7 +803,7 @@ shader = ExtResource("5_wh61w")
 metadata/_edit_group_ = true
 
 [node name="Sprite" type="Sprite3D" parent="room-builder/Ceiling8" unique_id=1078988590]
-material_override = SubResource("ShaderMaterial_ji5wm")
+material_override = SubResource("ShaderMaterial_ml644")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
@@ -855,7 +829,7 @@ metadata/_edit_group_ = true
 shape = SubResource("BoxShape3D_smftw")
 
 [node name="Sprite" type="Sprite3D" parent="room-builder/NWall2" unique_id=1215180480]
-material_override = SubResource("ShaderMaterial_44kdk")
+material_override = SubResource("ShaderMaterial_kjsvr")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
@@ -874,7 +848,7 @@ shader = ExtResource("5_wh61w")
 metadata/_edit_group_ = true
 
 [node name="Sprite" type="Sprite3D" parent="room-builder/Ceiling9" unique_id=1454364215]
-material_override = SubResource("ShaderMaterial_5ury3")
+material_override = SubResource("ShaderMaterial_sno2d")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
@@ -900,7 +874,7 @@ metadata/_edit_group_ = true
 shape = SubResource("BoxShape3D_203v2")
 
 [node name="Sprite" type="Sprite3D" parent="room-builder/SWall3" unique_id=286768573]
-material_override = SubResource("ShaderMaterial_bu8to")
+material_override = SubResource("ShaderMaterial_75v1t")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
@@ -926,7 +900,7 @@ metadata/_edit_group_ = true
 shape = SubResource("BoxShape3D_evg1g")
 
 [node name="Sprite" type="Sprite3D" parent="room-builder/WWall" unique_id=1554275700]
-material_override = SubResource("ShaderMaterial_kyct2")
+material_override = SubResource("ShaderMaterial_h47gy")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
@@ -945,7 +919,7 @@ shader = ExtResource("5_wh61w")
 metadata/_edit_group_ = true
 
 [node name="Sprite" type="Sprite3D" parent="room-builder/Ceiling10" unique_id=1195160489]
-material_override = SubResource("ShaderMaterial_k4nxa")
+material_override = SubResource("ShaderMaterial_d8m3b")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
@@ -964,7 +938,7 @@ shader = ExtResource("5_wh61w")
 metadata/_edit_group_ = true
 
 [node name="Sprite" type="Sprite3D" parent="room-builder/Ceiling11" unique_id=741738407]
-material_override = SubResource("ShaderMaterial_ml644")
+material_override = SubResource("ShaderMaterial_rhsmj")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
@@ -990,7 +964,7 @@ metadata/_edit_group_ = true
 shape = SubResource("BoxShape3D_dq1kc")
 
 [node name="Sprite" type="Sprite3D" parent="room-builder/WWall3" unique_id=1456828027]
-material_override = SubResource("ShaderMaterial_kjsvr")
+material_override = SubResource("ShaderMaterial_lkq2c")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
@@ -1009,7 +983,7 @@ shader = ExtResource("5_wh61w")
 metadata/_edit_group_ = true
 
 [node name="Sprite" type="Sprite3D" parent="room-builder/Ceiling12" unique_id=1488190040]
-material_override = SubResource("ShaderMaterial_sno2d")
+material_override = SubResource("ShaderMaterial_yasr2")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
@@ -1035,7 +1009,7 @@ metadata/_edit_group_ = true
 shape = SubResource("BoxShape3D_wdftr")
 
 [node name="Sprite" type="Sprite3D" parent="room-builder/NWall3" unique_id=631375691]
-material_override = SubResource("ShaderMaterial_75v1t")
+material_override = SubResource("ShaderMaterial_htpth")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
@@ -1061,7 +1035,7 @@ metadata/_edit_group_ = true
 shape = SubResource("BoxShape3D_1ry7v")
 
 [node name="Sprite" type="Sprite3D" parent="room-builder/WWall4" unique_id=988618252]
-material_override = SubResource("ShaderMaterial_h47gy")
+material_override = SubResource("ShaderMaterial_iaa4b")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
@@ -1122,25 +1096,17 @@ texture = ExtResource("12_l36sr")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.27, -0.1, 0)
 shape = SubResource("BoxShape3D_nvt6a")
 
+[node name="mixer3d" type="Node3D" parent="Exit/Door" unique_id=1946076454]
+script = ExtResource("16_1dmg8")
+
 [node name="FuseBox" parent="." unique_id=2133596498 node_paths=PackedStringArray("Door") instance=ExtResource("13_kropw")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 2.482564, 0.5, 0.04)
 Door = NodePath("../Exit/Door")
 
 [node name="Note" parent="." unique_id=1049265717 instance=ExtResource("14_vdtvl")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 1.5, 0.48, 3.9921052)
-Title = "Maintenance"
+Title = ""
 Text = "You spend a lot of time down here, don't you? Let's go into the dark room, there's always something there for you."
-
-[node name="RoomLight" type="OmniLight3D" parent="." unique_id=666823078]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5, 0.88, 1.65)
-light_color = Color(1, 0.92, 0.8, 1)
-light_energy = 1.45
-shadow_enabled = true
-omni_range = 1.895
-
-[node name="DoorLightPlaceholder" type="MeshInstance3D" parent="." unique_id=79094253]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 0.69, 0.025)
-mesh = SubResource("BoxMesh_ds4ga")
 
 [node name="darkroom" type="Node3D" parent="." unique_id=789569027 node_paths=PackedStringArray("box")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 14, 0, -4)
@@ -1151,7 +1117,62 @@ box = NodePath("../FuseBox")
 visible = false
 
 [node name="DarkRoomChanged" parent="darkroom" unique_id=1507947728 instance=ExtResource("17_2gxgr")]
-visible = false
 
-[node name="Player" parent="." unique_id=677720040 instance=ExtResource("21_b8gkj")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 0, 0.5)
+[node name="lightbulb" type="Node3D" parent="." unique_id=1148239671]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5556344, 0.70393556, 2.0158615)
+
+[node name="OmniLight3D" type="OmniLight3D" parent="lightbulb" unique_id=1585405841]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.046082973, 0)
+light_energy = 0.4
+light_size = 0.215
+shadow_enabled = true
+shadow_blur = 0.0
+omni_range = 1.895
+
+[node name="sprite1" type="Sprite3D" parent="lightbulb" unique_id=525533465]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.17899078, 0)
+material_override = SubResource("ShaderMaterial_qx5vj")
+pixel_size = 0.0133333
+shaded = true
+alpha_cut = 1
+texture_filter = 0
+texture = ExtResource("21_b8gkj")
+
+[node name="sprite2" type="Sprite3D" parent="lightbulb" unique_id=1582614233]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, -0.17899078, 0)
+material_override = SubResource("ShaderMaterial_qx5vj")
+pixel_size = 0.0133333
+shaded = true
+alpha_cut = 1
+texture_filter = 0
+texture = ExtResource("21_b8gkj")
+
+[node name="lightbulb2" type="Node3D" parent="." unique_id=410443426]
+transform = Transform3D(1, 0, 0, 0, -0.4659659, 0.88480264, 0, -0.88480264, -0.4659659, 0.9849852, 0.86555463, 0.21430612)
+
+[node name="OmniLight3D" type="OmniLight3D" parent="lightbulb2" unique_id=531999169]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.046082973, 0)
+light_color = Color(0.9516242, 0, 0.13449106, 1)
+light_energy = 0.232
+light_size = 0.215
+shadow_enabled = true
+shadow_blur = 0.0
+omni_range = 1.895
+
+[node name="sprite1" type="Sprite3D" parent="lightbulb2" unique_id=680408587]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.17899078, 0)
+material_override = SubResource("ShaderMaterial_qx5vj")
+pixel_size = 0.0133333
+shaded = true
+alpha_cut = 1
+texture_filter = 0
+texture = ExtResource("21_b8gkj")
+
+[node name="sprite2" type="Sprite3D" parent="lightbulb2" unique_id=962839176]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, -0.17899078, 0)
+material_override = SubResource("ShaderMaterial_qx5vj")
+pixel_size = 0.0133333
+shaded = true
+alpha_cut = 1
+texture_filter = 0
+texture = ExtResource("21_b8gkj")

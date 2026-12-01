@@ -7,6 +7,7 @@
 [ext_resource type="Shader" uid="uid://bgbx0bdvdq54j" path="res://art/shaders/materials/post_processing.gdshader" id="3_rt2n2"]
 [ext_resource type="Texture2D" uid="uid://cpa43f7hsu2nm" path="res://art/shaders/resources/value_to_thickness_curve.tres" id="4_c16ls"]
 [ext_resource type="PackedScene" uid="uid://1ds3j3qhenbg" path="res://scenes/rooms/hallway/hallway.tscn" id="6_rt2n2"]
+[ext_resource type="PackedScene" uid="uid://cvc7qe4ea7udb" path="res://scenes/rooms/endroom.tscn" id="8_18nlu"]
 
 [sub_resource type="FastNoiseLite" id="FastNoiseLite_al4p7"]
 
@@ -62,3 +63,6 @@ environment = SubResource("Environment_qolh1")
 
 [node name="MaintenanceRoom" parent="." unique_id=1987690450 instance=ExtResource("3_c16ls")]
 transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 4, 0, 27.003)
+
+[node name="endroom" parent="." unique_id=297834825 instance=ExtResource("8_18nlu")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 4, 0, 29)

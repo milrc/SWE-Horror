@@ -1,4 +1,4 @@
-# FUN HOUSE [replace with logo]
+# ![FUNHOUSE](./art/ui/Logo/logo.png)
 ### An Escape-Room Puzzle Game made in Godot 
 
 ## Development Team:
@@ -46,12 +46,12 @@ To keep within scope, we applied a pixelated style for our textures, using a tex
 
 ![bedroom floor](./art/bedroom/ruined_floor.png) ![bedroom wall](./art/bedroom/ruined_wall.png) ![bedroom ceiling](./art/bedroom/ruined_ceiling.png) ![bedroom door](./art/bedroom/ruined_door.png) ![hallway floor](./art/hallway/linolium_floor.png) ![hallway wall](./art/hallway/brick_wall.png) ![hallway ceiling](./art/hallway/dropceiling.png) ![hallway door](./art/hallway/glass_door.png) ![lightbulb](./art/bedroom/lightbulb.png)
 
-![bedroom floor normal](./art/bedroom/ruined_floor_normal.png) ![bedroom wall normal](./art/bedroom/ruined_wall_normal.png) ![bedroom ceiling normal](./art/bedroom/ruined_ceiling_normal.png)
+![bedroom floor normal](./art/bedroom/ruined_floor_normal.png) ![bedroom wall normal](./art/bedroom/ruined_wall_normal.png) ![bedroom ceiling normal](./art/bedroom/ruined_ceiling_normal.png) 
 
 We make extensive use of 2D sprites in 3D space, safe for objects with collision or interactable surfaces (ex. the cabinet, locker, and fuse box).
 
 A post-processing hashing texture combined with posterized lighting and a limited palette completes a retro aesthetic fitting of the game.
 
-![Room Teaser](./docs/images/room.png) ![Note Teaser](./docs/images/note.png)
+![Room Teaser](./docs/images/room.png) ![Maintenance Teaser](./docs/images/maintenance.png) ![Dark Room Teaser](./docs/images/figure.png)
 
 # Check out the [Game Design Document](https://coloradomesa365-my.sharepoint.com/:w:/g/personal/bdominguez_mavs_coloradomesa_edu/IQBb6ev-psimTppUSgUetgVwAcgUAhYSrP-sZKpfuTde_m4?e=hPDIic) for more details.

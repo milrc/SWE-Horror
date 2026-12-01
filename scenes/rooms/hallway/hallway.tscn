@@ -22,6 +22,7 @@
 [ext_resource type="Texture2D" uid="uid://bbr0m6nvamf2v" path="res://art/hallway/brick_door.png" id="19_g84on"]
 [ext_resource type="Texture2D" uid="uid://ccuvm46wivjup" path="res://art/hallway/drop_light.png" id="20_70yjj"]
 [ext_resource type="Shader" uid="uid://baq0widfnjh1j" path="res://art/shaders/materials/texel_space_double_sided.gdshader" id="20_oflxj"]
+[ext_resource type="Texture2D" uid="uid://cw26sxqcsnom3" path="res://art/maintenance/papers.png" id="23_n22dg"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_0yd4d"]
 render_priority = 0
@@ -391,6 +392,12 @@ render_priority = 0
 shader = ExtResource("20_oflxj")
 shader_parameter/texture_albedo = ExtResource("19_a4k46")
 shader_parameter/roughness = 0.75
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_wcc8s"]
+render_priority = 0
+shader = ExtResource("20_oflxj")
+shader_parameter/texture_albedo = ExtResource("23_n22dg")
+shader_parameter/roughness = 0.0
 
 [node name="Hallway" type="Node3D" unique_id=483328774 node_paths=PackedStringArray("RemoveOnSolution", "Exit")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
@@ -1428,6 +1435,15 @@ texture_filter = 0
 texture = ExtResource("19_a4k46")
 script = ExtResource("7_8aqp6")
 roughness = 0.75
+
+[node name="prop5" type="Sprite3D" parent="." unique_id=549433693]
+transform = Transform3D(0, -1, -4.371139e-08, -4.371139e-08, -4.371139e-08, 1, -1, 0, -4.371139e-08, 0.4910444, 0.03251995, 0.5116623)
+material_override = SubResource("ShaderMaterial_wcc8s")
+pixel_size = 0.013333334
+shaded = true
+texture_filter = 0
+texture = ExtResource("23_n22dg")
+script = ExtResource("7_8aqp6")
 
 [editable path="HallwaySegment3"]
 [editable path="HallwaySegment6"]

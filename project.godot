@@ -11,9 +11,9 @@ config_version=5
 [application]
 
 config/name="SWE Horror"
-run/main_scene="uid://b1pus62u2gbg4"
+run/main_scene="uid://mld822rvysrd"
 config/features=PackedStringArray("4.7", "C#", "Forward Plus")
-config/icon="res://icon.svg"
+config/icon="uid://cvojdvsljmwt0"
 
 [audio]
 

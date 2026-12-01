@@ -19,6 +19,7 @@ public partial class KeyBox : Node3D
 
     public void CheckKeys()
     {
+        Mixer.Instance.Play(SoundLibrary.Effects.LIGHTS);
         if(!Locked) return;
         bool flag = true;
         KeyCount = 0;
@@ -38,6 +39,7 @@ public partial class KeyBox : Node3D
     private void Unlock()
     {
         Locked = false;
+        Mixer.Instance.Play(SoundLibrary.Effects.LIGHT_HISS);
         UnlockDoor();
     }
 
