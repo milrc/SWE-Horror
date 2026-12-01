@@ -30,8 +30,8 @@ void fragment() {
 	vec2 uv = vec2(UV.x, 1.0 - UV.y);
 
     vec4 viewRay = INV_PROJECTION_MATRIX * vec4(uv*2.0 - 1.0, -1.0, 1.0); //clip * inverse projection
-    viewRay = vec4(viewRay.xy, -1.0, 0.0);
-    vec2 sphere_uv = spherical_map(normalize(mat3(INV_VIEW_MATRIX) * viewRay.xyz)); // Transform to camera-surrounding space
+    vec3 dir = normalize(mat3(INV_VIEW_MATRIX) * vec3(viewRay.xy, -1.0));
+    vec2 sphere_uv = spherical_map(dir); // Transform to camera-surrounding space
 
     color = texture(screen_texture, uv + get_noise(sphere_uv + vec2(0.125f))*color_boil).xyz; //sample screen texture
     color = linear_to_srgb(color); //convert from HDR to sRGB

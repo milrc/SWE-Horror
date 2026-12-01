@@ -64,7 +64,5 @@ public partial class Hallway : Node3D
         for (int i = 0; i < RemoveOnSolution.Count; i++) {
             RemoveOnSolution[i].QueueFree();
         }
-
-        //Make exit visible
     }
 }

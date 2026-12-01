@@ -1385,7 +1385,7 @@ shape = SubResource("BoxShape3D_kx1s5")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -9)
 
 [node name="Pivot" type="Node3D" parent="." unique_id=698973183 node_paths=PackedStringArray("WrongSideVisible")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 0, 0.5)
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0.5, 0, 0.5)
 script = ExtResource("4_btcgh")
 WrongSideVisible = NodePath("RemoteTransform3D/WrongSideVisible")
 
@@ -1410,7 +1410,7 @@ texture = SubResource("ViewportTexture_401xl")
 size = Vector2i(128, 128)
 
 [node name="TunnelCam" type="Camera3D" parent="FakeTunnel" unique_id=732809144]
-transform = Transform3D(1, 0, -6.3573026e-08, 0, 1, 0, 6.3573026e-08, 0, 1, -0.499999, 0.5, 11.81)
+transform = Transform3D(-1, 0, -2.384975e-08, 0, 1, 0, 2.384975e-08, 0, -1, -0.5000022, 0.5, -12.81)
 cull_mask = 1048573
 fov = 30.0
 
