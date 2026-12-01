@@ -3,6 +3,7 @@
 /android/
 *.csproj.old
 *.csproj.old.*
+export_presets.cfg
 
 # vscode
 .vscode/
