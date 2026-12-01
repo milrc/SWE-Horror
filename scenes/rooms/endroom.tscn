@@ -9,37 +9,37 @@
 [ext_resource type="Script" uid="uid://bv77fbmwpibv1" path="res://scripts/environment/Wall.cs" id="7_h7jri"]
 [ext_resource type="PackedScene" uid="uid://d08emnjwpfvhb" path="res://scenes/interactions/note.tscn" id="8_a2iru"]
 
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_5kkwg"]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_a2iru"]
 render_priority = 0
 shader = ExtResource("4_plehg")
 shader_parameter/texture_albedo = ExtResource("3_nu213")
 shader_parameter/roughness = 0.911
 
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_sxrot"]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_nu213"]
 render_priority = 0
 shader = ExtResource("4_plehg")
 shader_parameter/texture_albedo = ExtResource("3_nu213")
 shader_parameter/roughness = 0.911
 
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_5lg7c"]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_plehg"]
 render_priority = 0
 shader = ExtResource("4_plehg")
 shader_parameter/texture_albedo = ExtResource("3_nu213")
 shader_parameter/roughness = 0.911
 
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_yy1dr"]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_itd68"]
 render_priority = 0
 shader = ExtResource("4_plehg")
 shader_parameter/texture_albedo = ExtResource("3_nu213")
 shader_parameter/roughness = 0.911
 
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_8iyuu"]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_r613t"]
 render_priority = 0
 shader = ExtResource("4_plehg")
 shader_parameter/texture_albedo = ExtResource("3_nu213")
 shader_parameter/roughness = 0.911
 
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_gmobg"]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_h7jri"]
 render_priority = 0
 shader = ExtResource("4_plehg")
 shader_parameter/texture_albedo = ExtResource("3_nu213")
@@ -48,7 +48,7 @@ shader_parameter/roughness = 0.921
 [sub_resource type="BoxShape3D" id="BoxShape3D_c5n5g"]
 size = Vector3(1, 1, 0.05)
 
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_lhmdf"]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_5kkwg"]
 render_priority = 0
 shader = ExtResource("4_plehg")
 shader_parameter/texture_albedo = ExtResource("2_a2iru")
@@ -58,14 +58,14 @@ shader_parameter/roughness = 0.931
 [sub_resource type="BoxShape3D" id="BoxShape3D_w7kpj"]
 size = Vector3(1, 1, 0.05)
 
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_xbm26"]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_sxrot"]
 render_priority = 0
 shader = ExtResource("4_plehg")
 shader_parameter/texture_albedo = ExtResource("2_a2iru")
 shader_parameter/normal_map = ExtResource("2_a2iru")
 shader_parameter/roughness = 0.931
 
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_ajpp7"]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_5lg7c"]
 render_priority = 0
 shader = ExtResource("4_plehg")
 shader_parameter/texture_albedo = ExtResource("3_nu213")
@@ -74,7 +74,7 @@ shader_parameter/roughness = 0.921
 [sub_resource type="BoxShape3D" id="BoxShape3D_xj321"]
 size = Vector3(1, 1, 0.05)
 
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_mocnt"]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_yy1dr"]
 render_priority = 0
 shader = ExtResource("4_plehg")
 shader_parameter/texture_albedo = ExtResource("2_a2iru")
@@ -84,14 +84,14 @@ shader_parameter/roughness = 0.931
 [sub_resource type="BoxShape3D" id="BoxShape3D_pck2y"]
 size = Vector3(1, 1, 0.05)
 
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_m43dt"]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_8iyuu"]
 render_priority = 0
 shader = ExtResource("4_plehg")
 shader_parameter/texture_albedo = ExtResource("2_a2iru")
 shader_parameter/normal_map = ExtResource("2_a2iru")
 shader_parameter/roughness = 0.931
 
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_mqeen"]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_gmobg"]
 render_priority = 0
 shader = ExtResource("4_plehg")
 shader_parameter/texture_albedo = ExtResource("3_nu213")
@@ -100,7 +100,7 @@ shader_parameter/roughness = 0.921
 [sub_resource type="BoxShape3D" id="BoxShape3D_gjacg"]
 size = Vector3(1, 1, 0.05)
 
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_bkvuj"]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_c5n5g"]
 render_priority = 0
 shader = ExtResource("4_plehg")
 shader_parameter/texture_albedo = ExtResource("2_a2iru")
@@ -110,14 +110,14 @@ shader_parameter/roughness = 0.931
 [sub_resource type="BoxShape3D" id="BoxShape3D_fx53h"]
 size = Vector3(1, 1, 0.05)
 
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_ym88l"]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_lhmdf"]
 render_priority = 0
 shader = ExtResource("4_plehg")
 shader_parameter/texture_albedo = ExtResource("2_a2iru")
 shader_parameter/normal_map = ExtResource("2_a2iru")
 shader_parameter/roughness = 0.931
 
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_t4lmp"]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_w7kpj"]
 render_priority = 0
 shader = ExtResource("4_plehg")
 shader_parameter/texture_albedo = ExtResource("3_nu213")
@@ -126,7 +126,7 @@ shader_parameter/roughness = 0.921
 [sub_resource type="BoxShape3D" id="BoxShape3D_28xkc"]
 size = Vector3(1, 1, 0.05)
 
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_sejit"]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_xbm26"]
 render_priority = 0
 shader = ExtResource("4_plehg")
 shader_parameter/texture_albedo = ExtResource("2_a2iru")
@@ -136,14 +136,14 @@ shader_parameter/roughness = 0.931
 [sub_resource type="BoxShape3D" id="BoxShape3D_kk2eq"]
 size = Vector3(1, 1, 0.05)
 
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_n5kpe"]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ajpp7"]
 render_priority = 0
 shader = ExtResource("4_plehg")
 shader_parameter/texture_albedo = ExtResource("2_a2iru")
 shader_parameter/normal_map = ExtResource("2_a2iru")
 shader_parameter/roughness = 0.931
 
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_esq08"]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_xj321"]
 render_priority = 0
 shader = ExtResource("4_plehg")
 shader_parameter/texture_albedo = ExtResource("3_nu213")
@@ -152,7 +152,7 @@ shader_parameter/roughness = 0.921
 [sub_resource type="BoxShape3D" id="BoxShape3D_t6rr3"]
 size = Vector3(1, 1, 0.05)
 
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_subuy"]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_mocnt"]
 render_priority = 0
 shader = ExtResource("4_plehg")
 shader_parameter/texture_albedo = ExtResource("2_a2iru")
@@ -162,7 +162,7 @@ shader_parameter/roughness = 0.931
 [sub_resource type="BoxShape3D" id="BoxShape3D_ct704"]
 size = Vector3(1, 1, 0.05)
 
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_lwllt"]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_pck2y"]
 render_priority = 0
 shader = ExtResource("4_plehg")
 shader_parameter/texture_albedo = ExtResource("2_a2iru")
@@ -172,7 +172,7 @@ shader_parameter/roughness = 0.931
 [sub_resource type="BoxShape3D" id="BoxShape3D_4cnan"]
 size = Vector3(1, 1, 0.05)
 
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_58b57"]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_m43dt"]
 render_priority = 0
 shader = ExtResource("4_plehg")
 shader_parameter/texture_albedo = ExtResource("2_a2iru")
@@ -204,7 +204,7 @@ shader = ExtResource("4_plehg")
 metadata/_edit_group_ = true
 
 [node name="@Sprite3D@88672" type="Sprite3D" parent="room/Floor" unique_id=935029570]
-material_override = SubResource("ShaderMaterial_5kkwg")
+material_override = SubResource("ShaderMaterial_a2iru")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
@@ -222,7 +222,7 @@ shader = ExtResource("4_plehg")
 metadata/_edit_group_ = true
 
 [node name="@Sprite3D@88674" type="Sprite3D" parent="room/Floor2" unique_id=2092977891]
-material_override = SubResource("ShaderMaterial_sxrot")
+material_override = SubResource("ShaderMaterial_nu213")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
@@ -240,7 +240,7 @@ shader = ExtResource("4_plehg")
 metadata/_edit_group_ = true
 
 [node name="@Sprite3D@88676" type="Sprite3D" parent="room/Floor3" unique_id=313087390]
-material_override = SubResource("ShaderMaterial_5lg7c")
+material_override = SubResource("ShaderMaterial_plehg")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
@@ -258,7 +258,7 @@ shader = ExtResource("4_plehg")
 metadata/_edit_group_ = true
 
 [node name="@Sprite3D@88678" type="Sprite3D" parent="room/Floor4" unique_id=625511067]
-material_override = SubResource("ShaderMaterial_yy1dr")
+material_override = SubResource("ShaderMaterial_itd68")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
@@ -276,7 +276,7 @@ shader = ExtResource("4_plehg")
 metadata/_edit_group_ = true
 
 [node name="@Sprite3D@88680" type="Sprite3D" parent="room/Floor5" unique_id=2109191983]
-material_override = SubResource("ShaderMaterial_8iyuu")
+material_override = SubResource("ShaderMaterial_r613t")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
@@ -294,7 +294,7 @@ shader = ExtResource("4_plehg")
 metadata/_edit_group_ = true
 
 [node name="@Sprite3D@88682" type="Sprite3D" parent="room/Ceiling" unique_id=1276226054]
-material_override = SubResource("ShaderMaterial_gmobg")
+material_override = SubResource("ShaderMaterial_h7jri")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
@@ -319,7 +319,7 @@ metadata/_edit_group_ = true
 shape = SubResource("BoxShape3D_c5n5g")
 
 [node name="@Sprite3D@88690" type="Sprite3D" parent="room/EWall" unique_id=1607948602]
-material_override = SubResource("ShaderMaterial_lhmdf")
+material_override = SubResource("ShaderMaterial_5kkwg")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
@@ -345,7 +345,7 @@ metadata/_edit_group_ = true
 shape = SubResource("BoxShape3D_w7kpj")
 
 [node name="@Sprite3D@88694" type="Sprite3D" parent="room/WWall" unique_id=1539607087]
-material_override = SubResource("ShaderMaterial_xbm26")
+material_override = SubResource("ShaderMaterial_sxrot")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
@@ -364,7 +364,7 @@ shader = ExtResource("4_plehg")
 metadata/_edit_group_ = true
 
 [node name="@Sprite3D@88696" type="Sprite3D" parent="room/Ceiling2" unique_id=1493231046]
-material_override = SubResource("ShaderMaterial_ajpp7")
+material_override = SubResource("ShaderMaterial_5lg7c")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
@@ -389,7 +389,7 @@ metadata/_edit_group_ = true
 shape = SubResource("BoxShape3D_xj321")
 
 [node name="@Sprite3D@88700" type="Sprite3D" parent="room/EWall2" unique_id=1035089067]
-material_override = SubResource("ShaderMaterial_mocnt")
+material_override = SubResource("ShaderMaterial_yy1dr")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
@@ -415,7 +415,7 @@ metadata/_edit_group_ = true
 shape = SubResource("BoxShape3D_pck2y")
 
 [node name="@Sprite3D@88704" type="Sprite3D" parent="room/WWall2" unique_id=274415141]
-material_override = SubResource("ShaderMaterial_m43dt")
+material_override = SubResource("ShaderMaterial_8iyuu")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
@@ -434,7 +434,7 @@ shader = ExtResource("4_plehg")
 metadata/_edit_group_ = true
 
 [node name="@Sprite3D@88706" type="Sprite3D" parent="room/Ceiling3" unique_id=534791442]
-material_override = SubResource("ShaderMaterial_mqeen")
+material_override = SubResource("ShaderMaterial_gmobg")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
@@ -459,7 +459,7 @@ metadata/_edit_group_ = true
 shape = SubResource("BoxShape3D_gjacg")
 
 [node name="@Sprite3D@88710" type="Sprite3D" parent="room/EWall3" unique_id=959522732]
-material_override = SubResource("ShaderMaterial_bkvuj")
+material_override = SubResource("ShaderMaterial_c5n5g")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
@@ -485,7 +485,7 @@ metadata/_edit_group_ = true
 shape = SubResource("BoxShape3D_fx53h")
 
 [node name="@Sprite3D@88714" type="Sprite3D" parent="room/WWall3" unique_id=1195036315]
-material_override = SubResource("ShaderMaterial_ym88l")
+material_override = SubResource("ShaderMaterial_lhmdf")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
@@ -504,7 +504,7 @@ shader = ExtResource("4_plehg")
 metadata/_edit_group_ = true
 
 [node name="@Sprite3D@88716" type="Sprite3D" parent="room/Ceiling4" unique_id=1539481341]
-material_override = SubResource("ShaderMaterial_t4lmp")
+material_override = SubResource("ShaderMaterial_w7kpj")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
@@ -529,7 +529,7 @@ metadata/_edit_group_ = true
 shape = SubResource("BoxShape3D_28xkc")
 
 [node name="@Sprite3D@88720" type="Sprite3D" parent="room/EWall4" unique_id=1671741679]
-material_override = SubResource("ShaderMaterial_sejit")
+material_override = SubResource("ShaderMaterial_xbm26")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
@@ -555,7 +555,7 @@ metadata/_edit_group_ = true
 shape = SubResource("BoxShape3D_kk2eq")
 
 [node name="@Sprite3D@88724" type="Sprite3D" parent="room/WWall4" unique_id=1592898707]
-material_override = SubResource("ShaderMaterial_n5kpe")
+material_override = SubResource("ShaderMaterial_ajpp7")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
@@ -574,7 +574,7 @@ shader = ExtResource("4_plehg")
 metadata/_edit_group_ = true
 
 [node name="@Sprite3D@88726" type="Sprite3D" parent="room/Ceiling5" unique_id=1612929548]
-material_override = SubResource("ShaderMaterial_esq08")
+material_override = SubResource("ShaderMaterial_xj321")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
@@ -599,7 +599,7 @@ metadata/_edit_group_ = true
 shape = SubResource("BoxShape3D_t6rr3")
 
 [node name="@Sprite3D@88730" type="Sprite3D" parent="room/NWall" unique_id=983208198]
-material_override = SubResource("ShaderMaterial_subuy")
+material_override = SubResource("ShaderMaterial_mocnt")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
@@ -625,7 +625,7 @@ metadata/_edit_group_ = true
 shape = SubResource("BoxShape3D_ct704")
 
 [node name="@Sprite3D@88734" type="Sprite3D" parent="room/EWall5" unique_id=1860641564]
-material_override = SubResource("ShaderMaterial_lwllt")
+material_override = SubResource("ShaderMaterial_pck2y")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
@@ -651,7 +651,7 @@ metadata/_edit_group_ = true
 shape = SubResource("BoxShape3D_4cnan")
 
 [node name="@Sprite3D@88738" type="Sprite3D" parent="room/WWall5" unique_id=725067267]
-material_override = SubResource("ShaderMaterial_58b57")
+material_override = SubResource("ShaderMaterial_m43dt")
 pixel_size = 0.013333334
 shaded = true
 double_sided = false
@@ -669,4 +669,6 @@ Text = "its
 			time
 							to
 										wake
-														up."
+														up.
+
+(end of demo)"

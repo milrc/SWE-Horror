@@ -1445,6 +1445,13 @@ texture_filter = 0
 texture = ExtResource("23_n22dg")
 script = ExtResource("7_8aqp6")
 
+[node name="Note" parent="." unique_id=1604318236 instance=ExtResource("15_b1bbl")]
+transform = Transform3D(-0.14008987, 0.5228226, -0.31249997, 0.6037036, 0.16176191, 7.916617e-08, 0.08088103, -0.30185178, -0.5412659, 0.6484919, 0.0014691055, -1.9701734)
+Title = ""
+Text = "No person to truly call a friend.
+
+				Just a bunch of bullies."
+
 [editable path="HallwaySegment3"]
 [editable path="HallwaySegment6"]
 [editable path="HallwaySegment8"]

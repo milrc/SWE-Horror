@@ -8,6 +8,7 @@ public partial class KeyBox : Node3D
     
     private int KeyCount = 0;
     private bool Locked = true;
+    private Mixer3D mixer;
 
     [Signal]
     public delegate void KeyPlacedEventHandler(int keycount);
@@ -15,11 +16,12 @@ public partial class KeyBox : Node3D
     public override void _Ready()
     {
         base._Ready();
+        mixer = GetNode<Mixer3D>("mixer3d");
     }
 
     public void CheckKeys()
     {
-        Mixer.Instance.Play(SoundLibrary.Effects.LIGHTS);
+        mixer.Play(SoundLibrary.Effects.LIGHTS);
         if(!Locked) return;
         bool flag = true;
         KeyCount = 0;
