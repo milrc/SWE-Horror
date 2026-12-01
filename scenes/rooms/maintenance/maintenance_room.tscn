@@ -99,7 +99,8 @@ shader_parameter/roughness = 0.0
 render_priority = 0
 shader = ExtResource("5_wh61w")
 shader_parameter/texture_albedo = ExtResource("4_2gxgr")
-shader_parameter/roughness = 0.0
+shader_parameter/normal_map = ExtResource("8_wh61w")
+shader_parameter/roughness = 0.615
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_5ury3"]
 size = Vector3(1, 1, 0.05)
@@ -108,7 +109,8 @@ size = Vector3(1, 1, 0.05)
 render_priority = 0
 shader = ExtResource("5_wh61w")
 shader_parameter/texture_albedo = ExtResource("2_ksdws")
-shader_parameter/roughness = 0.0
+shader_parameter/normal_map = ExtResource("9_2gxgr")
+shader_parameter/roughness = 0.634
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_kyct2"]
 size = Vector3(1, 1, 0.05)
@@ -117,13 +119,15 @@ size = Vector3(1, 1, 0.05)
 render_priority = 0
 shader = ExtResource("5_wh61w")
 shader_parameter/texture_albedo = ExtResource("2_ksdws")
-shader_parameter/roughness = 0.0
+shader_parameter/normal_map = ExtResource("9_2gxgr")
+shader_parameter/roughness = 0.634
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_yogat"]
 render_priority = 0
 shader = ExtResource("5_wh61w")
 shader_parameter/texture_albedo = ExtResource("4_2gxgr")
-shader_parameter/roughness = 0.0
+shader_parameter/normal_map = ExtResource("8_wh61w")
+shader_parameter/roughness = 0.615
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_kjsvr"]
 size = Vector3(1, 1, 0.05)
@@ -132,19 +136,22 @@ size = Vector3(1, 1, 0.05)
 render_priority = 0
 shader = ExtResource("5_wh61w")
 shader_parameter/texture_albedo = ExtResource("2_ksdws")
-shader_parameter/roughness = 0.0
+shader_parameter/normal_map = ExtResource("9_2gxgr")
+shader_parameter/roughness = 0.634
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_gby48"]
 render_priority = 0
 shader = ExtResource("5_wh61w")
 shader_parameter/texture_albedo = ExtResource("4_2gxgr")
-shader_parameter/roughness = 0.0
+shader_parameter/normal_map = ExtResource("8_wh61w")
+shader_parameter/roughness = 0.615
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_ji5wm"]
 render_priority = 0
 shader = ExtResource("5_wh61w")
 shader_parameter/texture_albedo = ExtResource("4_2gxgr")
-shader_parameter/roughness = 0.0
+shader_parameter/normal_map = ExtResource("8_wh61w")
+shader_parameter/roughness = 0.615
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_qx5vj"]
 size = Vector3(1, 1, 0.05)
@@ -153,7 +160,8 @@ size = Vector3(1, 1, 0.05)
 render_priority = 0
 shader = ExtResource("5_wh61w")
 shader_parameter/texture_albedo = ExtResource("2_ksdws")
-shader_parameter/roughness = 0.0
+shader_parameter/normal_map = ExtResource("9_2gxgr")
+shader_parameter/roughness = 0.634
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_rhsmj"]
 size = Vector3(1, 1, 0.05)
@@ -162,31 +170,36 @@ size = Vector3(1, 1, 0.05)
 render_priority = 0
 shader = ExtResource("5_wh61w")
 shader_parameter/texture_albedo = ExtResource("2_ksdws")
-shader_parameter/roughness = 0.0
+shader_parameter/normal_map = ExtResource("9_2gxgr")
+shader_parameter/roughness = 0.634
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_bu8to"]
 render_priority = 0
 shader = ExtResource("5_wh61w")
 shader_parameter/texture_albedo = ExtResource("4_2gxgr")
-shader_parameter/roughness = 0.0
+shader_parameter/normal_map = ExtResource("8_wh61w")
+shader_parameter/roughness = 0.615
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_kyct2"]
 render_priority = 0
 shader = ExtResource("5_wh61w")
 shader_parameter/texture_albedo = ExtResource("4_2gxgr")
-shader_parameter/roughness = 0.0
+shader_parameter/normal_map = ExtResource("8_wh61w")
+shader_parameter/roughness = 0.615
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_k4nxa"]
 render_priority = 0
 shader = ExtResource("5_wh61w")
 shader_parameter/texture_albedo = ExtResource("4_2gxgr")
-shader_parameter/roughness = 0.0
+shader_parameter/normal_map = ExtResource("8_wh61w")
+shader_parameter/roughness = 0.615
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_ml644"]
 render_priority = 0
 shader = ExtResource("5_wh61w")
 shader_parameter/texture_albedo = ExtResource("4_2gxgr")
-shader_parameter/roughness = 0.0
+shader_parameter/normal_map = ExtResource("8_wh61w")
+shader_parameter/roughness = 0.615
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_smftw"]
 size = Vector3(1, 1, 0.05)
@@ -195,13 +208,15 @@ size = Vector3(1, 1, 0.05)
 render_priority = 0
 shader = ExtResource("5_wh61w")
 shader_parameter/texture_albedo = ExtResource("2_ksdws")
-shader_parameter/roughness = 0.0
+shader_parameter/normal_map = ExtResource("9_2gxgr")
+shader_parameter/roughness = 0.634
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_sno2d"]
 render_priority = 0
 shader = ExtResource("5_wh61w")
 shader_parameter/texture_albedo = ExtResource("4_2gxgr")
-shader_parameter/roughness = 0.0
+shader_parameter/normal_map = ExtResource("8_wh61w")
+shader_parameter/roughness = 0.615
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_203v2"]
 size = Vector3(1, 1, 0.05)
@@ -210,7 +225,8 @@ size = Vector3(1, 1, 0.05)
 render_priority = 0
 shader = ExtResource("5_wh61w")
 shader_parameter/texture_albedo = ExtResource("2_ksdws")
-shader_parameter/roughness = 0.0
+shader_parameter/normal_map = ExtResource("9_2gxgr")
+shader_parameter/roughness = 0.634
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_evg1g"]
 size = Vector3(1, 1, 0.05)
@@ -219,19 +235,22 @@ size = Vector3(1, 1, 0.05)
 render_priority = 0
 shader = ExtResource("5_wh61w")
 shader_parameter/texture_albedo = ExtResource("2_ksdws")
-shader_parameter/roughness = 0.0
+shader_parameter/normal_map = ExtResource("9_2gxgr")
+shader_parameter/roughness = 0.634
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_d8m3b"]
 render_priority = 0
 shader = ExtResource("5_wh61w")
 shader_parameter/texture_albedo = ExtResource("4_2gxgr")
-shader_parameter/roughness = 0.0
+shader_parameter/normal_map = ExtResource("8_wh61w")
+shader_parameter/roughness = 0.615
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_rhsmj"]
 render_priority = 0
 shader = ExtResource("5_wh61w")
 shader_parameter/texture_albedo = ExtResource("4_2gxgr")
-shader_parameter/roughness = 0.0
+shader_parameter/normal_map = ExtResource("8_wh61w")
+shader_parameter/roughness = 0.615
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_dq1kc"]
 size = Vector3(1, 1, 0.05)
@@ -240,13 +259,15 @@ size = Vector3(1, 1, 0.05)
 render_priority = 0
 shader = ExtResource("5_wh61w")
 shader_parameter/texture_albedo = ExtResource("2_ksdws")
-shader_parameter/roughness = 0.0
+shader_parameter/normal_map = ExtResource("9_2gxgr")
+shader_parameter/roughness = 0.634
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_yasr2"]
 render_priority = 0
 shader = ExtResource("5_wh61w")
 shader_parameter/texture_albedo = ExtResource("4_2gxgr")
-shader_parameter/roughness = 0.0
+shader_parameter/normal_map = ExtResource("8_wh61w")
+shader_parameter/roughness = 0.615
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_wdftr"]
 size = Vector3(1, 1, 0.05)
@@ -255,7 +276,8 @@ size = Vector3(1, 1, 0.05)
 render_priority = 0
 shader = ExtResource("5_wh61w")
 shader_parameter/texture_albedo = ExtResource("2_ksdws")
-shader_parameter/roughness = 0.0
+shader_parameter/normal_map = ExtResource("9_2gxgr")
+shader_parameter/roughness = 0.634
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_1ry7v"]
 size = Vector3(1, 1, 0.05)
@@ -264,7 +286,8 @@ size = Vector3(1, 1, 0.05)
 render_priority = 0
 shader = ExtResource("5_wh61w")
 shader_parameter/texture_albedo = ExtResource("2_ksdws")
-shader_parameter/roughness = 0.0
+shader_parameter/normal_map = ExtResource("9_2gxgr")
+shader_parameter/roughness = 0.634
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_yss2x"]
 render_priority = 0
