@@ -17,7 +17,7 @@
 
 ![Hall Teaser](./docs/images/hall.png)
 
-## Game Design and [Game Design Document](https://coloradomesa365-my.sharepoint.com/:w:/g/personal/bdominguez_mavs_coloradomesa_edu/IQBb6ev-psimTppUSgUetgVwAcgUAhYSrP-sZKpfuTde_m4?e=hPDIic)
+## Game Design and [Game Design Document](https://docs.google.com/document/d/1TIhcp21tegxRWMEk0mVwj65Kb9YAlqXd/edit?usp=sharing&ouid=101245323458767622277&rtpof=true&sd=true)
 
 Our team made extensive use of a Game Design Document to keep the design and implementation of our game aligned with our initial vision and goals. The Design Document also helped keep us within scope.
 
@@ -54,4 +54,4 @@ A post-processing hashing texture combined with posterized lighting and a limite
 
 ![Room Teaser](./docs/images/room.png) ![Maintenance Teaser](./docs/images/maintenance.png) ![Dark Room Teaser](./docs/images/figure.png)
 
-# Check out the [Game Design Document](https://coloradomesa365-my.sharepoint.com/:w:/g/personal/bdominguez_mavs_coloradomesa_edu/IQBb6ev-psimTppUSgUetgVwAcgUAhYSrP-sZKpfuTde_m4?e=hPDIic) for more details.
+# Check out the [Game Design Document](https://docs.google.com/document/d/1TIhcp21tegxRWMEk0mVwj65Kb9YAlqXd/edit?usp=sharing&ouid=101245323458767622277&rtpof=true&sd=true) for more details.
