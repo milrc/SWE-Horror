@@ -8,7 +8,7 @@
 
 **Bernardo Mejia** - Object Interaction System, Player Movement, Room 2
 
-**Heriberto Dominguez** - Art, Music, Shaders, Game Design Lead, Room 3
+**Heriberto Dominguez** - Art, Shaders, Game Design Lead, Room 3
 
 ## Overview
 ***FUN HOUSE*** is a simple escape-room puzzle game. The player's goal is to find an exit out of an unwinding, unending nightmare. Find notes, decipher who you may be, use "keys", and...
